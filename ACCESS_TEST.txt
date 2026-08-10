@@ -1,0 +1,8 @@
+CHATGPT_PUBLIC_REPOSITORY_ACCESS_TEST
+
+verification_code: DW-20260810-7F3C9A
+repository_visibility: public
+contains_project_or_xiaohongshu_data: false
+
+Instruction for the reviewer:
+Read this file from GitHub and return the verification_code exactly.
