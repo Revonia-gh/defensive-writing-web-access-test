@@ -17,11 +17,11 @@
 
 | 层 | 原件物理行 | 非空行 | Bytes | 公开材料 |
 |---|---:|---:|---:|---|
-| 用户级 `AGENTS.md` | 46 | 32 | 2,533 | `02_local_rules/user_AGENTS_sanitized.md` |
-| 项目级 `AGENTS.md` | 67 | 50 | 4,465 | `02_local_rules/project_AGENTS_sanitized.md` |
-| 长期 `revision_control.txt` | 432 | 376 | 140,433 | 不公开正文；本文件只记录结构性风险 |
-| `academic-humanizer/SKILL.md` | 103 | 73 | 7,287 | `03_skills/academic-humanizer/SKILL.md` |
-| `writing-conventions.md` | 61 | 40 | 3,206 | `02_local_rules/writing_conventions_sanitized.md` |
+| 用户级 `AGENTS.md` | 46 | 32 | 2,533 | `06_runtime_evidence/01_effective_rules/user_AGENTS_limited_redaction.md` |
+| 项目级 `AGENTS.md` | 67 | 50 | 4,465 | `06_runtime_evidence/01_effective_rules/project_AGENTS_limited_redaction.md` |
+| 长期 `revision_control.txt` | 432 | 376 | 140,433 | `06_runtime_evidence/02_revision_control/revision_control_limited_redaction.txt` |
+| `academic-humanizer/SKILL.md` | 103 | 73 | 7,287 | `06_runtime_evidence/03_skills/academic-humanizer/SKILL.md` |
+| `writing-conventions.md` | 61 | 40 | 3,206 | `06_runtime_evidence/01_effective_rules/writing_conventions_limited_redaction.md` |
 | **合计** | **709** | **571** | **157,924** | 见上 |
 
 ## 按需 Skill 与参考材料
@@ -34,6 +34,8 @@
 | `references/ai-patterns.md` | 107 | Skill 按需引用 |
 | `references/replacement-tables.md` | 334 | Skill 按需引用 |
 | `scripts/aigc_scan.py` | 334 | 执行脚本；不应默认作为自然语言规则全文加载 |
+
+用户级 general `humanizer/SKILL.md` 另有 412 行。它不应无条件计入固定 709 行，但 2026-08-04 的真实 humanization 运行确认同时使用了 general humanizer 与 academic overlay。`aigc-reduce` 还引用一个本地不存在的 `detection-principles.md`；缺失记录见 `06_runtime_evidence/03_skills/aigc-reduce/references/detection-principles.MISSING.md`。
 
 若错误地把 Skill、两份参考表和脚本全文都放入提示，上下文会从 709 行扩张到 1,608 行。合理审核必须分别评估“必读”“触发后读”“引用时读”和“只执行不读”。
 

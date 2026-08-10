@@ -1,0 +1,20 @@
+STATUS LEGEND
+CONFIRMED_READ = explicitly named in the retained run provenance
+CONFIRMED_APPLIED = explicitly named as an applied Skill or rule layer
+CONFIRMED_INSPECTED_NOT_APPLIED = explicitly inspected and rejected
+EXPECTED_DISCOVERY_NOT_RUN_LOGGED = expected from Codex discovery, but not separately named in the run record
+NOT_RECORDED = unavailable; do not infer exact content
+
+CONFIRMED_READ project AGENTS.md
+CONFIRMED_READ revision_control.txt
+CONFIRMED_READ canonical English Word master
+CONFIRMED_READ necessary Chinese-source passages; exact passage file list NOT_RECORDED
+CONFIRMED_READ active writing and document skills; exact open order NOT_RECORDED
+CONFIRMED_APPLIED humanizer v2.9.1
+CONFIRMED_APPLIED academic-humanizer
+CONFIRMED_APPLIED docx-lifecycle preservation rules
+CONFIRMED_INSPECTED_NOT_APPLIED aigc-reduce
+EXPECTED_DISCOVERY_NOT_RUN_LOGGED user-level AGENTS.md
+NOT_RECORDED exact historical user prompt
+NOT_RECORDED per-run reasoning effort
+NOT_RECORDED token-by-token assembled context

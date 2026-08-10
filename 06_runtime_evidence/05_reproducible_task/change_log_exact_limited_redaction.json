@@ -1,0 +1,119 @@
+[
+  {
+    "paragraph_index": 7,
+    "risk": "low",
+    "complete_original": "Morphological analysis remains the first basis for palaeontological classification, but fragmentary skeletal material and closely related taxa often leave morphology with limited resolving power1. Ancient DNA supplied an independent molecular line of evidence after its first applications in historical and archaeological materials2,3, yet DNA is chemically fragile. Its survival is controlled by hydrolysis, oxidation, microbial activity, burial temperature and post-excavation handling. Quantitative decay work on dated Dinornis remains estimated a mitochondrial DNA half-life of about 521 years for 242 bp fragments at 13.1 °C, implying a rapid loss of amplifiable DNA under warm and humid conditions4. Proteins, especially type I collagen in bone and dentine and selected enamel proteins in highly mineralized tooth enamel, can persist longer because their molecular structures are protected by triple-helical folding, cross-linking and association with bioapatite5–8. Palaeoproteomics has therefore become a practical route for deep-time molecular evidence. Enamel and mineral-bound proteins have resolved the phylogenetic position of early Pleistocene Stephanorhinus from Dmanisi, supported the placement of Gigantopithecus blacki as an early-diverging pongine, and identified informative dental proteomes in Homo antecessor9–13. Recent work on six Middle Pleistocene Homo erectus teeth from Zhoukoudian, Hexian and Sunjiadong further shows that ancient enamel proteins can preserve population-level information in Chinese subtropical and temperate contexts14. These examples do not mean that ordinary bone and dentine from humid cave deposits will perform similarly. They show why a low-cost and minimally destructive screening step is needed before scarce fossils are consumed by mass spectrometry.",
+    "revision_guidance": "Remove a generic causal transition and a negative-pivot closing while retaining the evidence chain.",
+    "complete_revision": "Morphological analysis remains the first basis for palaeontological classification, but fragmentary skeletal material and closely related taxa often leave morphology with limited resolving power1. Ancient DNA supplied an independent molecular line of evidence after its first applications in historical and archaeological materials2,3, yet DNA is chemically fragile. Its survival is controlled by hydrolysis, oxidation, microbial activity, burial temperature and post-excavation handling. Quantitative decay work on dated Dinornis remains estimated a mitochondrial DNA half-life of about 521 years for 242 bp fragments at 13.1 °C, implying a rapid loss of amplifiable DNA under warm and humid conditions4. Proteins, especially type I collagen in bone and dentine and selected enamel proteins in highly mineralized tooth enamel, can persist longer because their molecular structures are protected by triple-helical folding, cross-linking and association with bioapatite5–8. Palaeoproteomics can recover molecular evidence from deeper time. Enamel and mineral-bound proteins have resolved the phylogenetic position of early Pleistocene Stephanorhinus from Dmanisi, supported the placement of Gigantopithecus blacki as an early-diverging pongine, and identified informative dental proteomes in Homo antecessor9–13. Recent work on six Middle Pleistocene Homo erectus teeth from Zhoukoudian, Hexian and Sunjiadong further shows that ancient enamel proteins can preserve population-level information in Chinese subtropical and temperate contexts14. The demonstrated longevity of mineral-bound proteins does not establish equivalent preservation in ordinary bone and dentine from humid caves. A low-cost, minimally destructive screen is needed before scarce fossils are consumed by mass spectrometry.",
+    "reason": "Remove a generic causal transition and a negative-pivot closing while retaining the evidence chain.",
+    "numeric_tokens_preserved": true
+  },
+  {
+    "paragraph_index": 9,
+    "risk": "low",
+    "complete_original": "The Meiling-Zhaoyangshan locality in Liyang, Jiangsu Province, provides such a test case. The site lies in a subtropical karst setting influenced by East Asian monsoon precipitation and carbonate hydrology30,31. The local mammalian fossil assemblage includes Cervus sp., Crocuta sp., Ursus sp., Rhinoceros sinensis, Bovidae, Panthera tigris and Sus sp., with bone, dentine and enamel preserved to varying degrees. The study asks three connected questions. First, can the AmI/P > 0.02 line rank candidate specimens from this fauna? Second, can the published aDNA-oriented IRSF < 4.2 line be used to exclude dense tissues such as dentine? Third, how do AmI/P, IRSF and C/P correspond to MALDI-TOF-MS peptide recovery in comparative materials spanning different preservation states? The aim is to define a conservative prescreening logic for subtropical karst fossils: rank candidates by organic signal, record mineral alteration explicitly, retain plausible dense-tissue candidates and require direct peptide evidence before making taxonomic or preservation claims.",
+    "revision_guidance": "Replace the First/Second/Third question template with a compact statement of the same three research tests.",
+    "complete_revision": "The Meiling-Zhaoyangshan locality in Liyang, Jiangsu Province, provides such a test case. The site lies in a subtropical karst setting influenced by East Asian monsoon precipitation and carbonate hydrology30,31. The local mammalian fossil assemblage includes Cervus sp., Crocuta sp., Ursus sp., Rhinoceros sinensis, Bovidae, Panthera tigris and Sus sp., with bone, dentine and enamel preserved to varying degrees. The analysis tests whether AmI/P > 0.02 can rank local candidates, whether IRSF < 4.2 would exclude dense tissues such as dentine, and how the three FTIR indices correspond to MALDI-TOF-MS peptide recovery across the comparative materials. The resulting prescreening logic ranks organic signal within tissue classes, records mineral alteration, retains plausible dense-tissue candidates and requires direct peptide evidence for taxonomic or preservation claims.",
+    "reason": "Replace the First/Second/Third question template with a compact statement of the same three research tests.",
+    "numeric_tokens_preserved": true
+  },
+  {
+    "paragraph_index": 40,
+    "risk": "low",
+    "complete_original": "The Crocodylidae osteoderm records (Figs. 18 and 20) had 0 of 11 reference peptide groups despite AmI/P values that would have made them attractive under a simple FTIR ranking. These spectra define the main over-ranking risk in the dataset. FTIR detected an organic or altered spectral contribution, but that contribution did not correspond to recoverable target collagen peptides. For this reason, the figure legends and discussion treat these records as organic-signal warnings rather than successful collagen screens.",
+    "revision_guidance": "Remove revision-process narration and a stock For this reason transition from the Crocodylidae interpretation.",
+    "complete_revision": "The Crocodylidae osteoderm records (Figs. 18 and 20) had 0 of 11 reference peptide groups despite AmI/P values that would rank them highly under a simple FTIR screen. Their organic or altered FTIR signal did not correspond to recoverable target collagen peptides. These records show how a simple FTIR ranking can over-rank porous tissues and are treated as warnings rather than successful collagen screens.",
+    "reason": "Remove revision-process narration and a stock For this reason transition from the Crocodylidae interpretation.",
+    "numeric_tokens_preserved": true
+  },
+  {
+    "paragraph_index": 44,
+    "risk": "low",
+    "complete_original": "FTIR-ATR supported candidate ranking in the Meiling-Zhaoyangshan dataset, but the comparative MALDI-TOF-MS subset was not a calibrated cross-taxon yield series. Acquisition ranges and reference panels differed among Ovis, Ursus and Crocodylidae. Within those constraints, high AmI/P coincided with the most complete within-panel coverage in modern Ovis sp. dentine, Ursus sp. records retained limited within-panel coverage, and Crocodylidae records retained none. This pattern supports AmI/P as a within-tissue ranking index and not as a universal pass/fail criterion.",
+    "revision_guidance": "State the cross-panel limitation directly and remove the generic This pattern supports conclusion.",
+    "complete_revision": "Because acquisition ranges and reference panels differed among Ovis, Ursus and Crocodylidae, the comparative MALDI-TOF-MS subset cannot be interpreted as a calibrated cross-taxon yield series. Within their respective panels, modern Ovis sp. dentine had the most complete coverage, Ursus sp. records had limited coverage, and Crocodylidae records had none. AmI/P can rank candidates within a tissue class, but it does not provide a universal pass/fail criterion.",
+    "reason": "State the cross-panel limitation directly and remove the generic This pattern supports conclusion.",
+    "numeric_tokens_preserved": true
+  },
+  {
+    "paragraph_index": 46,
+    "risk": "low",
+    "complete_original": "The mismatch between FTIR organic absorbance and peptide coverage is consistent with evidence that organic and inorganic fractions need not preserve together32,35. A specimen may retain mineral order after collagen loss or contain organic absorbance with no taxonomic peptide value. In subtropical karst assemblages, the indices form a joint risk profile: AmI/P ranks organic signal, IRSF describes mineral order, and C/P with carbonate peak position describes carbonate alteration. None establishes peptide survival alone.",
+    "revision_guidance": "Replace generic evaluative phrasing with the specific relationship between organic absorbance, mineral order and peptide evidence.",
+    "complete_revision": "The divergence between FTIR organic absorbance and peptide-group coverage agrees with evidence that organic and inorganic fractions can alter independently32,35. Mineral order can persist after collagen loss, and organic absorbance may remain without taxonomically informative peptides. In this setting, the indices measure different parts of preservation risk: AmI/P ranks organic signal, IRSF describes mineral order, and C/P together with carbonate peak position records carbonate alteration. None establishes peptide survival alone.",
+    "reason": "Replace generic evaluative phrasing with the specific relationship between organic absorbance, mineral order and peptide evidence.",
+    "numeric_tokens_preserved": true
+  },
+  {
+    "paragraph_index": 49,
+    "risk": "low",
+    "complete_original": "Thermal age is relevant because protein hydrolysis increases with temperature5,9. Warm karst caves can therefore have a higher effective degradation burden than cooler temperate sites of similar chronological age. Temperature is only part of the degradation burden. Repeated wetting, water chemistry and carbonate saturation can alter the mineral phase while the remaining protein fraction follows its own degradation path. This is the setting in which a high IRSF value can reflect recrystallization without completely excluding residual peptides.",
+    "revision_guidance": "Combine a staccato sequence into a connected, evidence-bounded explanation of thermal and hydrological effects.",
+    "complete_revision": "Thermal age is relevant because protein hydrolysis increases with temperature5,9. Warm karst caves may impose a greater effective degradation burden than cooler temperate sites of similar age, but temperature acts alongside repeated wetting, water chemistry and carbonate saturation. These processes can alter the mineral phase independently of the remaining protein fraction, allowing a high IRSF value to coexist with residual peptides.",
+    "reason": "Combine a staccato sequence into a connected, evidence-bounded explanation of thermal and hydrological effects.",
+    "numeric_tokens_preserved": true
+  },
+  {
+    "paragraph_index": 59,
+    "risk": "low",
+    "complete_original": "Current limits define the next sampling step",
+    "revision_guidance": "Replace a generic challenges-and-next-steps heading with a descriptive section title.",
+    "complete_revision": "Limits of inference and sampling priorities",
+    "reason": "Replace a generic challenges-and-next-steps heading with a descriptive section title.",
+    "numeric_tokens_preserved": true
+  },
+  {
+    "paragraph_index": 60,
+    "risk": "low",
+    "complete_original": "The main limitation is the absence of direct MALDI-TOF-MS data from local Meiling-Zhaoyangshan fossils. Local candidates are evaluated by FTIR-ATR, while the peptide evidence comes from comparative materials. ZX-3505, ZX-1153 and other local fossils cannot be described as collagen-positive until those records are tested directly. Keeping this distinction explicit avoids overstating the local peptide result.",
+    "revision_guidance": "Remove numbered limitation framing and state the evidential boundary directly.",
+    "complete_revision": "No local Meiling-Zhaoyangshan fossil has been analysed by MALDI-TOF-MS. FTIR-ATR can rank local candidates, but peptide evidence currently comes only from comparative materials. ZX-3505, ZX-1153 and the other local fossils should remain candidates rather than being described as collagen-positive until direct testing is completed.",
+    "reason": "Remove numbered limitation framing and state the evidential boundary directly.",
+    "numeric_tokens_preserved": true
+  },
+  {
+    "paragraph_index": 61,
+    "risk": "low",
+    "complete_original": "The second limitation is sample structure and metadata. The high-IRSF dentine observation relies mainly on one comparative Ursus sp. record whose provenance and age require confirmation. The comparative specimens differ in taxon, age, locality, tissue structure and burial history, so they cannot isolate each variable statistically. Available records do not identify the collection repository, accession series or sampling-permission identifiers for all material. A stronger follow-up design would pair bone and dentine from the same taxon and locality and test both under the same FTIR-ATR and MALDI-TOF-MS protocols.",
+    "revision_guidance": "Remove second-limitation scaffolding and make the comparative-set constraint explicit.",
+    "complete_revision": "Interpretation is also constrained by the composition and documentation of the comparative set. Evidence that peptide recovery can persist despite high IRSF rests mainly on one comparative Ursus sp. record whose provenance and age require confirmation. Because the specimens differ in taxon, age, locality, tissue structure and burial history, the contribution of each variable cannot be isolated statistically. Collection repositories, accession series and sampling-permission identifiers are also incomplete. A stronger follow-up would pair bone and dentine from the same taxon and locality under identical FTIR-ATR and MALDI-TOF-MS protocols.",
+    "reason": "Remove second-limitation scaffolding and make the comparative-set constraint explicit.",
+    "numeric_tokens_preserved": true
+  },
+  {
+    "paragraph_index": 62,
+    "risk": "low",
+    "complete_original": "The third limitation concerns analytical controls and reference data. No procedural, extraction or digestion blank was documented, so the contaminant-mass screen cannot establish where non-target peaks entered the workflow. No traceable open dentine MALDI-TOF-MS reference for Ursus sp. was located. The strongest traceable source is the Cambridge Core article and official supplementary peak lists of García-Vázquez et al., which report Ursus spelaeus and Ursus arctos skeletal collagen38. Fig. 19 accordingly uses only the published U. spelaeus E-3-89 bone-collagen peak-list positions.",
+    "revision_guidance": "Remove third-limitation scaffolding and narrow the source statement to the traceable evidence actually available.",
+    "complete_revision": "Analytical controls and reference coverage impose a separate constraint. No procedural, extraction or digestion blank was documented, so the contaminant-mass screen cannot establish where non-target peaks entered the workflow. No traceable open dentine MALDI-TOF-MS reference for Ursus sp. was located. The available traceable evidence is limited to the Cambridge Core article and official supplementary peak lists of García-Vázquez et al., which report Ursus spelaeus and Ursus arctos skeletal collagen38. Fig. 19 accordingly uses only the published U. spelaeus E-3-89 bone-collagen peak-list positions.",
+    "reason": "Remove third-limitation scaffolding and narrow the source statement to the traceable evidence actually available.",
+    "numeric_tokens_preserved": true
+  },
+  {
+    "paragraph_index": 64,
+    "risk": "low",
+    "complete_original": "A screening strategy for subtropical karst faunas can proceed in three stages. First, rank records by AmI/P within each tissue class instead of applying a single cross-tissue cutoff. This prevents enamel, dentine and bone from being forced into the same biological expectation. Second, use IRSF, C/P and carbonate peak position to mark mineral alteration risk. High IRSF should lower confidence, but it should not automatically remove high-AmI/P dentine from the candidate list. Third, validate the highest-ranked candidates by peptide mass fingerprinting and treat automated taxonomic candidates as provisional until they agree with diagnostic windows and specimen identity.",
+    "revision_guidance": "Retain the three-stage scientific workflow while removing repetitive First/Second/Third prose.",
+    "complete_revision": "Screening should begin by ranking AmI/P within each tissue class, because bone, dentine and enamel do not share the same biological expectation. IRSF, C/P and carbonate peak position then record mineral-alteration risk; high IRSF lowers confidence but does not automatically remove high-AmI/P dentine from consideration. The highest-ranked candidates require peptide mass fingerprinting, and automated taxonomic candidates remain provisional until diagnostic windows and specimen identity agree.",
+    "reason": "Retain the three-stage scientific workflow while removing repetitive First/Second/Third prose.",
+    "numeric_tokens_preserved": true
+  },
+  {
+    "paragraph_index": 65,
+    "risk": "low",
+    "complete_original": "For Meiling-Zhaoyangshan, this strategy makes the local candidates conservative but actionable. Most local fossils have weak AmI/P values and should not be prioritized for destructive testing unless other archaeological or morphological reasons exist. The highest local AmI/P records, including ZX-3505 and ZX-1153, should be considered first. Dense tissue records should remain eligible even when IRSF is above 4.2, provided that AmI/P and visual preservation justify the cost. Porous records with high AmI/P but strong mineral or contamination risk should be treated cautiously.",
+    "revision_guidance": "Remove the promotional actionable label and compress repetitive sampling advice into a concrete priority order.",
+    "complete_revision": "Applied to Meiling-Zhaoyangshan, this strategy assigns most local fossils a low priority for destructive testing unless archaeological or morphological considerations justify sampling. ZX-3505 and ZX-1153 are among the highest local AmI/P records and should be tested first. Dense tissues remain eligible when IRSF exceeds 4.2 if AmI/P and visual preservation justify the cost, whereas porous records with comparable AmI/P require greater caution when mineral alteration or contamination risk is high.",
+    "reason": "Remove the promotional actionable label and compress repetitive sampling advice into a concrete priority order.",
+    "numeric_tokens_preserved": true
+  },
+  {
+    "paragraph_index": 66,
+    "risk": "low",
+    "complete_original": "FTIR-ATR can reduce wasted sampling, but it cannot certify palaeoprotein preservation. In humid karst deposits, candidate selection depends on the combined evidence from organic signal, mineral alteration, tissue structure and archaeological value. The Meiling-Zhaoyangshan dataset supports this more cautious, context-specific use of FTIR-ATR.",
+    "revision_guidance": "Replace a generic closing with a precise statement of what the dataset supports.",
+    "complete_revision": "FTIR-ATR narrows the candidate pool but does not establish palaeoprotein preservation. Candidate selection in humid karst deposits must integrate organic signal, mineral alteration, tissue structure and archaeological value. The Meiling-Zhaoyangshan data support a context-specific prescreen based on these lines of evidence.",
+    "reason": "Replace a generic closing with a precise statement of what the dataset supports.",
+    "numeric_tokens_preserved": true
+  }
+]
