@@ -55,7 +55,7 @@ $builder = New-Object System.Text.StringBuilder
 [void]$builder.AppendLine("")
 [void]$builder.AppendLine("## Scope")
 [void]$builder.AppendLine("")
-[void]$builder.AppendLine("The package includes the earlier review material plus the limited-redaction runtime supplement: complete revision control, current effective rules, relevant Skills, actual Codex configuration, exact observed paragraph pairs, five focused cases, and validation records. Complete Word/PDF manuscripts, raw data, original images, browser sessions, API or access secrets, and direct personal identifiers remain excluded.")
+[void]$builder.AppendLine("The package includes the earlier review material, the limited-redaction runtime supplement, and the post-ChangeSet current-stack addendum: complete historical revision control, current control sources, relevant Skills, configuration evidence, exact observed paragraph pairs, executed ChangeSet records, rollback patches, test prompts and outputs, and validation records. Complete Word/PDF manuscripts, raw data, original images, browser sessions, API or access secrets, and direct personal identifiers remain excluded.")
 [void]$builder.AppendLine("")
 [void]$builder.AppendLine("## Files and SHA-256")
 [void]$builder.AppendLine("")
@@ -67,7 +67,7 @@ foreach ($row in $rows) {
 [void]$builder.AppendLine("")
 [void]$builder.AppendLine("## Publication boundary")
 [void]$builder.AppendLine("")
-[void]$builder.AppendLine("Only files in this working-tree manifest are intended for the evidence PR. The missing detection-principles.md is represented by a missing-file record, not invented content. No model parameter or manuscript source file is changed by this publication branch.")
+[void]$builder.AppendLine("Only files in this working-tree manifest are intended for the evidence PR. The missing detection-principles.md is represented by a missing-file record, not invented content. The post-ChangeSet addendum records local rule changes and later drift but does not itself change model parameters, Skills or manuscript sources.")
 
 $manifestPath = Join-Path $repoRoot ($manifestRelative.Replace("/", "\"))
 [System.IO.File]::WriteAllText($manifestPath, $builder.ToString(), $utf8NoBom)

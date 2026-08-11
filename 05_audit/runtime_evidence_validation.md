@@ -2,6 +2,8 @@
 
 Validation date: 2026-08-11
 
+Scope note: this file validates the pre-ChangeSet runtime supplement at commit `f7be15973b6c4af2ae80fdcb4c9eec162bfae821`. For the later control stack, executed ChangeSets and drift finding, read `../06_runtime_evidence/07_post_changeset_review/CURRENT_STATUS.md` and its separate static validation record.
+
 ## Result
 
 `PASS` for the evidence-publication scope. This validates redaction, file parsing, source-to-output structure, case provenance, and retained scientific boundaries. It does not validate a causal relationship between reasoning effort and defensive writing.

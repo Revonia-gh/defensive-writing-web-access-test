@@ -1,16 +1,18 @@
 # Runtime evidence supplement
 
-This directory supplements the earlier public review package with the actual local rule stack and one observed manuscript-humanization run. Redaction is deliberately narrow: API or access secrets, email addresses, direct personal names, student identifiers, local account names, and private path roots are removed. Research topics, specimen identifiers, scientific constraints, historical order, repeated rules, timestamps, model settings, and machine-check results are retained.
+This directory contains the original runtime supplement and a later post-ChangeSet snapshot. Redaction is deliberately narrow: API or access secrets, email addresses, direct personal names, student identifiers, local account names, and private path roots are removed. Research topics, specimen identifiers, scientific constraints, historical order, repeated rules, timestamps, model settings, and machine-check results are retained.
 
 ## Reading order for GPT-5.6 Pro
 
-1. `02_revision_control/revision_control_limited_redaction.txt`: all 432 physical lines, including active rules and chronological history.
-2. `01_effective_rules/`: current user-level rules, project rules, and writing conventions with their original structure.
-3. `03_skills/humanizer/SKILL.md` and `03_skills/academic-humanizer/SKILL.md`: the general Skill and academic controlling overlay used in the observed run.
-4. The existing repository files under `03_skills/aigc-reduce/`, followed by `03_skills/aigc-reduce/references/detection-principles.MISSING.md`.
-5. `04_configuration/config_limited_redaction.toml` and `04_configuration/effective_loading_notes.md`.
-6. `05_reproducible_task/`: exact source/revision pairs, run provenance, verification, and a reconstructed replay prompt.
-7. `06_cases/`: five focused evaluation cases. The unfiltered set of all 13 changed paragraphs remains in `05_reproducible_task/change_log_exact_limited_redaction.json`.
+1. `07_post_changeset_review/CURRENT_STATUS.md`: current decision state, later configuration drift and questions for the next Web review.
+2. `07_post_changeset_review/current_stack/`: the current three-file control route, project rules, writing conventions and CS-01 migration map.
+3. `07_post_changeset_review/execution/`: CS-01/03/04 checkpoints, rollback patches and both validation rounds.
+4. `02_revision_control/revision_control_limited_redaction.txt`: the untouched 432-line historical archive.
+5. `01_effective_rules/`: the pre-ChangeSet rule snapshot; do not label it current.
+6. `03_skills/humanizer/SKILL.md` and `03_skills/academic-humanizer/SKILL.md`: unchanged Skill evidence used in the observed run.
+7. The existing repository files under `03_skills/aigc-reduce/`, followed by `03_skills/aigc-reduce/references/detection-principles.MISSING.md`.
+8. `04_configuration/config_limited_redaction.toml` and `04_configuration/effective_loading_notes.md`: configuration snapshot, not proof of run-specific causality.
+9. `05_reproducible_task/` and `06_cases/`: original run evidence and focused cases.
 
 ## Evidence status
 
@@ -22,6 +24,9 @@ This directory supplements the earlier public review package with the actual loc
 | Actual Codex configuration | Available with account and private path roots redacted | `04_configuration/config_limited_redaction.toml` |
 | Actual loading record or reproducible task | Partial observed record plus replay package | `05_reproducible_task/` |
 | Real defensive-writing before/after cases | Five focused cases plus all 13 unfiltered changes | `06_cases/` and the exact change log |
+| Executed CS-01/03/04 records | Available with prompts, outputs, acceptances, checkpoints and rollback patches | `07_post_changeset_review/execution/` |
+| Current post-acceptance control stack | Available with limited redaction | `07_post_changeset_review/current_stack/` |
+| Post-acceptance drift status | Available; prior tests do not validate the expanded stack | `07_post_changeset_review/CURRENT_STATUS.md` |
 
 ## Causal limits
 
@@ -32,3 +37,5 @@ This directory supplements the earlier public review package with the actual loc
 - `aigc-reduce` was inspected and explicitly rejected for the observed run; it was not applied to the 13 paragraph changes.
 
 `source_manifest.json` records original byte counts, physical line counts, source SHA-256 hashes, output hashes, and redaction-marker counts without publishing original private paths.
+
+`07_post_changeset_review/source_manifest.json` provides the same traceability for the current control stack and executed ChangeSet evidence.

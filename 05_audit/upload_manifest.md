@@ -5,13 +5,13 @@
 - Target public repository: https://github.com/Revonia-gh/defensive-writing-web-access-test
 - Evidence branch: agent/add-runtime-evidence
 - Manifest generated: 2026-08-11
-- Included files: 56; normalized total: 379,388 bytes.
+- Included files: 83; normalized total: 523,251 bytes.
 - Hash basis: UTF-8 without BOM, line endings normalized to LF, matching GitHub raw text.
 - This manifest and ACCESS_TEST.txt are excluded from the hash table.
 
 ## Scope
 
-The package includes the earlier review material plus the limited-redaction runtime supplement: complete revision control, current effective rules, relevant Skills, actual Codex configuration, exact observed paragraph pairs, five focused cases, and validation records. Complete Word/PDF manuscripts, raw data, original images, browser sessions, API or access secrets, and direct personal identifiers remain excluded.
+The package includes the earlier review material, the limited-redaction runtime supplement, and the post-ChangeSet current-stack addendum: complete historical revision control, current control sources, relevant Skills, configuration evidence, exact observed paragraph pairs, executed ChangeSet records, rollback patches, test prompts and outputs, and validation records. Complete Word/PDF manuscripts, raw data, original images, browser sessions, API or access secrets, and direct personal identifiers remain excluded.
 
 ## Files and SHA-256
 
@@ -33,10 +33,10 @@ The package includes the earlier review material plus the limited-redaction runt
 | 04_current_state/configuration_audit.md | 4,918 | AB18F2FCA0BBDE63E20B0694FADEBF4DCEF664D87DE7084D62A3D8314D534803 |
 | 04_current_state/rule_stack_snapshot.md | 5,520 | 47121BC90137F56B800B34633E65926DD70275C4E39A0362F2059C2E06560B82 |
 | 05_audit/coverage_manifest.md | 2,912 | C20F51EC77FAF1A37E650D38127E5A4013BF88D072CEB0B76E603D8B7A0EE4E4 |
-| 05_audit/generate_upload_manifest.ps1 | 3,684 | 8B0A4160FC31822C147207944BE9461363B3EAFBE7B409F81FC23E98A9D230CC |
+| 05_audit/generate_upload_manifest.ps1 | 3,848 | 34491DC679421CC2D1E209C07EDDA2D6991355017DFBF52321097A8524E8FA74 |
 | 05_audit/quarantine_manifest.md | 1,055 | E45B6EA592A3A2D0D806B4AFEFBB12650F83109233BDF2D01E6C285E96A0161D |
-| 05_audit/redaction_log.md | 3,036 | DC5C5FE83CDA91541C91B9CBFD043378F0C2F1397B69C4339DCADA5F6EEE521C |
-| 05_audit/runtime_evidence_validation.md | 3,217 | A933FAFDC69027E8FB8E533B810E6B560ADA095C3F2E6B1817709B8FAC0040DC |
+| 05_audit/redaction_log.md | 3,599 | D64E9B13DE9A11C1195108C8F80DC39FF13B6618FA0D5F926AD008267D5585D2 |
+| 05_audit/runtime_evidence_validation.md | 3,525 | 2B75C3634BCE57FF2778CB03E53F550F2F12194214C78B392844B6FEBFE7DDF6 |
 | 06_runtime_evidence/01_effective_rules/project_AGENTS_limited_redaction.md | 4,465 | 3CE76A48D2D4233344A016AB0134AC38390554F398F61F1D220D3273B14DCB24 |
 | 06_runtime_evidence/01_effective_rules/user_AGENTS_limited_redaction.md | 2,523 | 2C5811051909C706B479D0C44D8EDFBB801CB65CC650E84EF6D1B9978CDF7322 |
 | 06_runtime_evidence/01_effective_rules/writing_conventions_limited_redaction.md | 3,206 | 9623FB45DBD0BB776B6AB0068524293FA576C8AA67F2A963BAE9B7A45ECD2754 |
@@ -69,11 +69,38 @@ The package includes the earlier review material plus the limited-redaction runt
 | 06_runtime_evidence/06_cases/case_05/notes.md | 752 | 252E20B8BE27AB902B35A9106EBD7B380F8F6CF83EA83C8FDEA7CC2E0C92EDD2 |
 | 06_runtime_evidence/06_cases/case_05/original.md | 357 | C557E27A817F0C062460BAE11D35D83C81FEA50ABF839DC415E2EC9FF25EF043 |
 | 06_runtime_evidence/06_cases/case_05/revised.md | 337 | 0CC32C081CD7B7AD4E375F57AE03B37F0F06A7D2992B99970E99EA27F278E460 |
+| 06_runtime_evidence/07_post_changeset_review/build_post_changeset_evidence.ps1 | 8,630 | 77DCCF05917C92F2D30345DA2F7C140B6930A4AB891807A72CEF5ED054BC560C |
+| 06_runtime_evidence/07_post_changeset_review/current_stack/codex_execution_baseline_limited_redaction.txt | 22,305 | 1B713DA776945E2E492C23762640B68E5492133DD64CDFC758EB89599185E8DC |
+| 06_runtime_evidence/07_post_changeset_review/current_stack/overall_instructions_limited_redaction.txt | 4,401 | 913BD2EEE55B3B184EDB9EC2A3B714265170116DD260592B966219870C1AD14A |
+| 06_runtime_evidence/07_post_changeset_review/current_stack/project_AGENTS_current_limited_redaction.md | 5,227 | 30DF8EC2A4D5D86FADCA42B1B502970643E4BA0BE12EC920C55D38C25C5F4E74 |
+| 06_runtime_evidence/07_post_changeset_review/current_stack/revision_control_active.txt | 12,307 | 1893EE17DF0D5D9331C0983614DB92E817CA008759EC0C2B4B6B3D5CB67D295A |
+| 06_runtime_evidence/07_post_changeset_review/current_stack/revision_control_active_mapping.json | 4,592 | B9138A55A077BCA65E646D8B15ED0A6BC2FACE7F497C10811D38AC214C9FC694 |
+| 06_runtime_evidence/07_post_changeset_review/current_stack/writing_conventions_current_limited_redaction.md | 3,437 | FA4730F685A6EAD16DA09DFE167BB4A9F3A784DC93BCD86D730DBF7A5154D139 |
+| 06_runtime_evidence/07_post_changeset_review/CURRENT_STATUS.md | 6,760 | 3D34FDC0FF7840B9499C45045DAAD8856DBBE95C853C985F636EC858CE1DD6C7 |
+| 06_runtime_evidence/07_post_changeset_review/execution/CS-01.checkpoint.json | 1,525 | 26BCB7FF27E5C8C41B046F759C4750B27E0505714E02482F7482E6F7B4F684A5 |
+| 06_runtime_evidence/07_post_changeset_review/execution/CS-01.rollback.patch | 700 | C251B7D94B82513047F07D879C24F95DC58F7853503A764003B9CB70E85FF008 |
+| 06_runtime_evidence/07_post_changeset_review/execution/CS-03.checkpoint.json | 1,142 | 071B5A1F511109CB0581942A4BDD3462B75C3043B8831BCFE062EB36B86811BA |
+| 06_runtime_evidence/07_post_changeset_review/execution/CS-03.rollback.patch | 479 | 6547C3F5637222462DFC3A137A46ACD92B60DBFF229047E33A7202B7827535E1 |
+| 06_runtime_evidence/07_post_changeset_review/execution/CS-04.checkpoint.json | 1,479 | 72CC3D9C19E527F98252D861E3F064190AFE7D1A99159972EB9209345555C9B5 |
+| 06_runtime_evidence/07_post_changeset_review/execution/CS-04.rollback.patch | 789 | 40BDFD48C8262D75489BC1ADECA5C533849DC3404F439B993476CFC08DD0C131 |
+| 06_runtime_evidence/07_post_changeset_review/execution/round1_acceptance.json | 1,286 | 675830DF5E1767D29B1BBE26E7A3406CF22F537287884524770B61F6965AE4AC |
+| 06_runtime_evidence/07_post_changeset_review/execution/round1_output.schema.json | 3,891 | 2CFE91A1BC52E2E9BC8E1EDE204C342561CD8109D9F3D9BEE7CAC72D37054A2E |
+| 06_runtime_evidence/07_post_changeset_review/execution/round1_output_limited_redaction.json | 10,743 | DFE93C2908D7891DA76CCE1B59A7D7244DCC2557081BAE2812546D1A83594948 |
+| 06_runtime_evidence/07_post_changeset_review/execution/round1_prompt_limited_redaction.txt | 3,244 | 4CA1F0BFD9A4400B6DD1B33E3E72451BA6FED3CA6DE3C9266C413DD3472E60E3 |
+| 06_runtime_evidence/07_post_changeset_review/execution/round1_runner_limited_redaction.ps1 | 1,265 | 285D9699970FB45329D97D7C4DD498FB22E66754EFF427276AE0EC7070A0887D |
+| 06_runtime_evidence/07_post_changeset_review/execution/round2_acceptance.json | 2,335 | 2E79AF5966A373C32FCA956BAC67A190A64EEF1C4567F275046A015F1CA081EE |
+| 06_runtime_evidence/07_post_changeset_review/execution/round2_output.schema.json | 4,500 | B3244E1E1FF9EAB84225EA6DB8F2606A088052C75CE7034AFEBA0E73E5865719 |
+| 06_runtime_evidence/07_post_changeset_review/execution/round2_output_limited_redaction.json | 19,310 | B674AC1E173C2FF4063D9D5A8B11E922B9B1C8FFCD7D56F6C641AE4A8807D0F3 |
+| 06_runtime_evidence/07_post_changeset_review/execution/round2_prompt_limited_redaction.txt | 2,927 | FDC8C6CF914A88F1C38369C042E29F8763BD4DAE25ABFF530DC5B408237A8999 |
+| 06_runtime_evidence/07_post_changeset_review/execution/round2_runner_limited_redaction.ps1 | 1,265 | 033BAE989E27235D5D680C9962A3BAF3E512247C29784121611CF39FFBCCDC6C |
+| 06_runtime_evidence/07_post_changeset_review/source_manifest.json | 10,398 | 1AD384BDA53EDF991D7671E64BB5938332660923CD62D880E8D39DAE8A2F3156 |
+| 06_runtime_evidence/07_post_changeset_review/STATIC_VERIFICATION.md | 3,899 | ACBEA56F999741BC07029FE58193D6EE42BA270434444FB7D6AC174CD142E746 |
 | 06_runtime_evidence/build_runtime_evidence.ps1 | 15,917 | 7583FA7B2143DDF239FD56F4EE55967E8A395FD597887FE19B2E77F879D43094 |
-| 06_runtime_evidence/EVIDENCE_INDEX.md | 3,251 | BBCF7001F993D62FB08CAD79F1E4F7CA89508534A192DCF8B9212DA8877F6D91 |
+| 06_runtime_evidence/EVIDENCE_INDEX.md | 3,915 | 9D0307C5ED5E964F32DA4094AC078E347692CF718E684972764846FE4BE72C15 |
 | 06_runtime_evidence/source_manifest.json | 11,176 | 39A45AC7E482AB13F7B6234846865697F8DB5CC632E31D72A4280853AF3C2DD5 |
-| README.md | 1,482 | 97BEB55E9144F0901A62375A35DCC88D31196D943A88405ACAC837AD24D63DB1 |
+| README.md | 1,735 | 185F492BC158FC4E83CE3102594ACA6FB01B04530D57167220AC52A976A7DA88 |
+| WEB_PRO_HANDOFF.md | 3,075 | E291053539B10348FFD96C57D3F2772BCF0145BAF679103256D0BA79DFFE27FA |
 
 ## Publication boundary
 
-Only files in this working-tree manifest are intended for the evidence PR. The missing detection-principles.md is represented by a missing-file record, not invented content. No model parameter or manuscript source file is changed by this publication branch.
+Only files in this working-tree manifest are intended for the evidence PR. The missing detection-principles.md is represented by a missing-file record, not invented content. The post-ChangeSet addendum records local rule changes and later drift but does not itself change model parameters, Skills or manuscript sources.

@@ -1,0 +1,18 @@
+{
+  "change_set": "CS-04",
+  "status": "ACCEPTED_ROUND_1",
+  "source": ".claude/references/writing-conventions.md",
+  "authority": "project writing conventions, subordinate to project AGENTS.md and academic-humanizer evidence-preservation boundaries",
+  "before_sha256": "9623FB45DBD0BB776B6AB0068524293FA576C8AA67F2A963BAE9B7A45ECD2754",
+  "after_sha256": "FA4730F685A6EAD16DA09DFE167BB4A9F3A784DC93BCD86D730DBF7A5154D139",
+  "before_rule": "**补充**：\"为推论\"→\"尚待更多样品检验\"；\"属间接推定\"→\"来自……的间接推定\"；破折号（——）正文禁止使用，改括号或逗号；删除\"确实\"\"是成立的\"\"在本批样品中\"等冗余。",
+  "after_rule": "**补充**：涉及推论时，先依据原文和现有证据判断样品数量或代表性是否构成实际限制；保留已有证据支持的样品范围限定，发现未写明的实质性限制时按项目 AGENTS.md 单独报告，不得机械改写为\"尚待更多样品检验\"；\"属间接推定\"→\"来自……的间接推定\"；破折号（——）正文禁止使用，改括号或逗号；删除\"确实\"\"是成立的\"\"在本批样品中\"等冗余。",
+  "scientific_impact_check": {
+    "facts_or_data_changed": false,
+    "citations_changed": false,
+    "counterexamples_removed": false,
+    "scope_or_reporting_boundaries_removed": false,
+    "manuscript_or_model_configuration_changed": false
+  },
+  "rollback_patch": "CS-04.rollback.patch"
+}

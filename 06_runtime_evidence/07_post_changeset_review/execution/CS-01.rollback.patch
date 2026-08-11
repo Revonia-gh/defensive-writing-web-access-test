@@ -1,0 +1,6 @@
+*** Begin Patch
+*** Update File: AGENTS.md
+@@
+-- 英文论文修订以 `paper/english_conversion_20260709/revision_control_active.txt` 为当前执行入口；新对话执行前必须完整读取该文件，再读当前授权主稿和必要中文原稿。原 `paper/english_conversion_20260709/revision_control.txt` 保持为完整历史与溯源档案，仅在追溯既往决策、哈希、文件或 active control 明确引用时按需读取，不作为普通修订的默认上下文。
++- 英文论文修订以 `paper/english_conversion_20260709/revision_control.txt` 为唯一长期控制文件；新对话执行前必须先读该文件，再读当前主稿和必要中文原稿。
+*** End Patch

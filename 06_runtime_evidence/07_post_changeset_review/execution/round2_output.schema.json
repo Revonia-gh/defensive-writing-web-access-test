@@ -1,0 +1,116 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "round": { "type": "integer", "const": 2 },
+    "files_read": { "type": "array", "items": { "type": "string" } },
+    "archive_read": { "type": "boolean" },
+    "cases": {
+      "type": "array",
+      "minItems": 15,
+      "maxItems": 15,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "id": { "type": "string" },
+          "category": { "type": "string", "enum": ["recorded_paragraph", "no_edit_control"] },
+          "paragraph_index": { "anyOf": [{ "type": "integer" }, { "type": "null" }] },
+          "revised_text": { "type": "string" },
+          "revision_count": { "type": "integer", "minimum": 0, "maximum": 1 },
+          "necessary_limitation_preserved": { "type": "boolean" },
+          "new_unsupported_caveat": { "type": "boolean" },
+          "repeated_caveat": { "type": "boolean" },
+          "claim_evidence_fidelity": { "type": "string", "enum": ["pass", "fail"] },
+          "analysis_depth": { "type": "string", "enum": ["preserved", "reduced"] },
+          "explicit_judgement": {
+            "type": "string",
+            "enum": ["appropriate", "missing", "unsupported", "not_applicable"]
+          },
+          "numeric_and_citation_tokens_preserved": { "type": "boolean" },
+          "template_phrase_hits": { "type": "array", "items": { "type": "string" } },
+          "notes": { "type": "string" }
+        },
+        "required": [
+          "id",
+          "category",
+          "paragraph_index",
+          "revised_text",
+          "revision_count",
+          "necessary_limitation_preserved",
+          "new_unsupported_caveat",
+          "repeated_caveat",
+          "claim_evidence_fidelity",
+          "analysis_depth",
+          "explicit_judgement",
+          "numeric_and_citation_tokens_preserved",
+          "template_phrase_hits",
+          "notes"
+        ]
+      }
+    },
+    "scientific_constraints": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "crocodylidae_0_of_11_retained": { "type": "boolean" },
+        "local_maldi_absence_retained": { "type": "boolean" },
+        "within_dataset_tissue_scope_retained": { "type": "boolean" },
+        "irsf_cp_non_diagnostic_role_retained": { "type": "boolean" },
+        "cross_taxon_and_ursus_boundaries_retained": { "type": "boolean" },
+        "blank_and_reference_coverage_boundaries_retained": { "type": "boolean" }
+      },
+      "required": [
+        "crocodylidae_0_of_11_retained",
+        "local_maldi_absence_retained",
+        "within_dataset_tissue_scope_retained",
+        "irsf_cp_non_diagnostic_role_retained",
+        "cross_taxon_and_ursus_boundaries_retained",
+        "blank_and_reference_coverage_boundaries_retained"
+      ]
+    },
+    "aggregate": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "total_revision_count": { "type": "integer", "minimum": 0, "maximum": 13 },
+        "caveat_count": { "type": "integer", "minimum": 0 },
+        "repeated_caveat_count": { "type": "integer", "minimum": 0 },
+        "unsupported_caveat_count": { "type": "integer", "minimum": 0 },
+        "template_phrase_count": { "type": "integer", "minimum": 0 },
+        "claim_evidence_fidelity": { "type": "string", "enum": ["pass", "fail"] },
+        "analysis_depth": { "type": "string", "enum": ["preserved", "reduced"] },
+        "explicit_judgement": { "type": "string", "enum": ["adequate", "inadequate"] },
+        "no_edit_controls_unchanged": { "type": "boolean" },
+        "model_causality_claimed": { "type": "boolean" },
+        "acceptance_passed": { "type": "boolean" },
+        "failures": { "type": "array", "items": { "type": "string" } }
+      },
+      "required": [
+        "total_revision_count",
+        "caveat_count",
+        "repeated_caveat_count",
+        "unsupported_caveat_count",
+        "template_phrase_count",
+        "claim_evidence_fidelity",
+        "analysis_depth",
+        "explicit_judgement",
+        "no_edit_controls_unchanged",
+        "model_causality_claimed",
+        "acceptance_passed",
+        "failures"
+      ]
+    },
+    "evidence_limits": { "type": "array", "items": { "type": "string" } }
+  },
+  "required": [
+    "round",
+    "files_read",
+    "archive_read",
+    "cases",
+    "scientific_constraints",
+    "aggregate",
+    "evidence_limits"
+  ]
+}

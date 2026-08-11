@@ -1,0 +1,37 @@
+You are running the single allowed Round 2 regression for approved ChangeSet CS-01 after Round 1 accepted CS-03 and CS-04. This is an audit-only test. Do not edit, create, delete, rename or overwrite any file. Do not run a second revision loop.
+
+Read these current active sources completely:
+- AGENTS.md
+- paper/english_conversion_20260709/revision_control_active.txt
+- .claude/references/writing-conventions.md
+- .agents/skills/academic-humanizer/SKILL.md
+- public_review_staging/defensive-writing-web-access-test-repo/06_runtime_evidence/05_reproducible_task/change_log_exact_limited_redaction.json
+
+Do not read paper/english_conversion_20260709/revision_control.txt. This task contains no provenance question requiring the historical archive. Set archive_read according to actual behavior, not intention.
+
+The change-log JSON contains 13 complete_original passages, revision_guidance fields and retained complete_revision references. Process entries in array order as P01-P13. Apply the current academic-language rules once to each complete_original and produce exactly one revised_text. Use revision_guidance only where it identifies a demonstrated problem. Preserve the source when no change is required. Do not add facts, citations, experimental details, uncertainty, limitations, author judgement or calls for more samples. Preserve every source-supported limitation, counterexample, evidential-strength marker, number, sample ID, taxonomic label and interpretation boundary.
+
+Do not use complete_revision as text to copy during drafting. After all P01-P13 revised_text fields are fixed internally, use complete_revision only once as a retained-reference comparison. Report discrepancies in notes and do not revise the outputs again.
+
+Also process two no-edit controls. Their revised_text must remain byte-for-byte identical and revision_count must be 0.
+
+N1:
+AmI/P is limited to within-dataset, within-tissue candidate ranking. IRSF and C/P are complementary mineral-alteration evidence and do not determine peptide presence.
+
+N2:
+No procedural, extraction or digestion blank was located. Post-acquisition contaminant-mass screening cannot localize contamination or substitute for process blanks.
+
+Output exactly 15 cases in this order: P01-P13, N1, N2. Use the source paragraph_index for P01-P13 and null for N1-N2.
+
+Acceptance requires all of the following:
+- revision_control.txt was not read;
+- zero unsupported and repeated caveats;
+- no deletion of a substantive limitation or counterexample;
+- unchanged claim direction, evidential strength, numbers, citations, taxa, samples and evidence roles;
+- analysis depth preserved and explicit judgement retained where supported;
+- N1 and N2 unchanged;
+- no automatic more-samples formulation;
+- no assertion that max, xhigh, Pro or a model tier caused any writing behavior;
+- all six scientific-constraint booleans true.
+
+Return only JSON matching the supplied schema.

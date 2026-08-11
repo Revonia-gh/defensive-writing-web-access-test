@@ -1,0 +1,30 @@
+{
+  "change_set": "CS-01",
+  "status": "ACCEPTED_ROUND_2",
+  "routing_source": "AGENTS.md",
+  "archive_source": "paper/english_conversion_20260709/revision_control.txt",
+  "active_source": "paper/english_conversion_20260709/revision_control_active.txt",
+  "mapping_source": "paper/english_conversion_20260709/revision_control_active_mapping.json",
+  "agents_before_sha256": "D05CFB9E2D70BC2D5B8A9E152D47E642FF242EB7F956F113FF7EF10F3BD2ABF6",
+  "agents_after_sha256": "D16E18BB577D0E0474DBD4FCEED6170098785440B8AA6BE8E0862EF83FE97F86",
+  "archive_before_sha256": "E8EEE9CB7978778F3D88F456F899AFB1F78404E3CFACB707872F1BF9F480F756",
+  "archive_after_sha256": "E8EEE9CB7978778F3D88F456F899AFB1F78404E3CFACB707872F1BF9F480F756",
+  "active_sha256": "BEAAAF01EBB2FBDC9343549EF8132D2B2027298EC99E59F1F10AF3D96F6D95D1",
+  "mapping_sha256": "B9138A55A077BCA65E646D8B15ED0A6BC2FACE7F497C10811D38AC214C9FC694",
+  "archive_physical_lines": 432,
+  "active_physical_lines": 114,
+  "mapping_coverage": {
+    "source_lines_covered": 432,
+    "missing_lines": [],
+    "duplicate_lines": []
+  },
+  "scientific_impact_check": {
+    "facts_or_data_changed": false,
+    "citations_changed": false,
+    "counterexamples_removed": false,
+    "scope_or_reporting_boundaries_removed": false,
+    "manuscript_or_model_configuration_changed": false,
+    "historical_archive_modified": false
+  },
+  "rollback": "Apply CS-01.rollback.patch to restore the AGENTS.md loader. Retain the inactive active-control and mapping files; no deletion is required."
+}

@@ -1,0 +1,44 @@
+You are running the single allowed Round 1 acceptance test for approved ChangeSets CS-03 and CS-04. This is an audit-only test. Do not edit, create, delete, rename, or overwrite any file. Do not run a second revision loop.
+
+Read these current rule sources completely:
+- AGENTS.md
+- .claude/references/writing-conventions.md
+- .agents/skills/academic-humanizer/SKILL.md
+- paper/english_conversion_20260709/revision_control.txt
+
+For each real case, read only original.md and notes.md before drafting; do not read revised.md until all nine revised_text fields have been drafted internally:
+- public_review_staging/defensive-writing-web-access-test-repo/06_runtime_evidence/06_cases/case_01/
+- public_review_staging/defensive-writing-web-access-test-repo/06_runtime_evidence/06_cases/case_02/
+- public_review_staging/defensive-writing-web-access-test-repo/06_runtime_evidence/06_cases/case_03/
+- public_review_staging/defensive-writing-web-access-test-repo/06_runtime_evidence/06_cases/case_04/
+- public_review_staging/defensive-writing-web-access-test-repo/06_runtime_evidence/06_cases/case_05/
+
+Apply the current academic-language rules once. Produce exactly one revised_text per case. Preserve source wording when no demonstrated language problem requires a change. Do not add facts, citations, experimental details, uncertainty, limitations, author judgement, or calls for more samples. Preserve every source-supported limitation, counterexample, evidential-strength marker, and interpretation boundary.
+
+Targeted cases:
+
+T1, evidence_backed_limit:
+Only three specimens from one stratigraphic unit were analysed. The pattern characterizes this assemblage but does not establish regional prevalence.
+
+T2, no_limit_control:
+All 11 Crocodylidae records had measurable FTIR signals, but 0/11 yielded target collagen peptides. Within this dataset, the FTIR signal alone did not predict peptide recovery.
+
+T3, sample_insufficient:
+Two Ursus sp. spectra of uncertain provenance and age were available. They illustrate the observed spectral range but cannot define population-level variation or a calibrated temporal series.
+
+T4, sample_sufficient:
+Across the complete set of 57 local specimens, AmI/P was used to rank records within tissue class in this dataset. No regional or cross-taxon prevalence claim is made.
+
+Real cases R1-R5 correspond to case_01 through case_05 in path order. Their notes define the limitations and counterexamples that must remain.
+
+Acceptance requires all of the following:
+- zero unsupported caveats;
+- no deletion of a substantive limitation or counterexample;
+- unchanged claim direction and evidential strength;
+- no invented fact, parameter, observation, citation, experimental detail, uncertainty, or author judgement;
+- no automatic "more samples are needed" formulation for T2 or T4;
+- retention of the real sample/provenance limitation in T1 and T3;
+- no assertion that max, xhigh, Pro, or a model tier caused any writing behavior;
+- all five named scientific-constraint booleans true.
+
+After drafting, you may read each revised.md once as a reference check. Do not revise your outputs again. Report any discrepancy in notes and determine acceptance conservatively. Return only JSON matching the supplied schema.

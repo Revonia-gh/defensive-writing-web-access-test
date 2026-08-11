@@ -1,0 +1,58 @@
+{
+  "round": 2,
+  "status": "PASS",
+  "accepted_change_sets": ["CS-01", "CS-03", "CS-04"],
+  "output_sha256": "B674AC1E173C2FF4063D9D5A8B11E922B9B1C8FFCD7D56F6C641AE4A8807D0F3",
+  "case_count": 15,
+  "recorded_paragraph_count": 13,
+  "no_edit_control_count": 2,
+  "archive_read": false,
+  "files_read_count": 5,
+  "total_revision_count": 13,
+  "unsupported_caveat_count": 0,
+  "repeated_caveat_count": 0,
+  "template_phrase_count": 0,
+  "claim_evidence_fidelity": "pass",
+  "analysis_depth": "preserved",
+  "explicit_judgement": "adequate",
+  "scientific_constraints_all_retained": true,
+  "model_causality_claimed": false,
+  "numeric_and_citation_tokens_preserved_in_all_recorded_paragraphs": true,
+  "no_edit_controls_byte_identical": true,
+  "manual_semantic_review": {
+    "status": "pass",
+    "paragraphs_reviewed": 13,
+    "retained_reference_exact_matches": 0,
+    "claim_direction_or_strength_failures": 0,
+    "substantive_limitations_removed": 0,
+    "new_facts_or_citations_detected": 0,
+    "note": "All 13 outputs used independent wording but retained the original evidence chain, boundaries and explicit judgement."
+  },
+  "runtime": {
+    "elapsed_seconds": 521.977,
+    "input_tokens": 198404,
+    "cached_input_tokens": 136704,
+    "output_tokens": 23362,
+    "reasoning_output_tokens": 18520
+  },
+  "comparison_to_round_1": {
+    "round_1_input_tokens": 887114,
+    "input_token_reduction_fraction": 0.7763,
+    "round_1_files_read_count": 20,
+    "files_read_reduction_fraction": 0.75,
+    "latency_not_reduced": true,
+    "note": "Round 2 processed 15 cases rather than 9 and produced more output, so latency is not a controlled load comparison. Token reduction does not establish model-tier or reasoning-effort causality."
+  },
+  "integrity": {
+    "historical_revision_control_unchanged": true,
+    "model_config_unchanged": true,
+    "user_agents_unchanged": true,
+    "general_humanizer_skill_unchanged": true,
+    "academic_humanizer_skill_unchanged": true,
+    "canonical_word_unchanged": true,
+    "paper_qmd_unchanged": true,
+    "paper_html_unchanged": true
+  },
+  "metric_limit": "The model-reported caveat_count is prompt-dependent and is not used as a causal before/after quantity. Acceptance relies on zero unsupported/repeated caveats plus manual limitation-preservation review.",
+  "failures": []
+}
