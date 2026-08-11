@@ -1,0 +1,129 @@
+{
+  "schema_version": 1,
+  "package_root": "07_manuscript_review",
+  "hash_basis": {
+    "source_sha256": "exact local source bytes at capture",
+    "public_sha256": "Git repository blob bytes after LF normalization",
+    "content_diff": "decoded UTF-8 physical lines; line-ending normalization is excluded"
+  },
+  "redaction_scope": [
+    "api_key_or_token_or_private_key",
+    "email",
+    "user_name",
+    "student_id",
+    "windows_user_name_and_private_absolute_path"
+  ],
+  "bibliography_or_csl_discovered_in_qmd_yaml": false,
+  "files": [
+    {
+      "source_label": "paper_current",
+      "target_path": "07_manuscript_review/manuscript/paper_current_limited_redaction.qmd",
+      "source_sha256": "255972EF1668F556C08575B7554D7F00A43D9F3CAEABE68537392C86303E48A3",
+      "public_sha256": "EE1D232282B1832DED8A124306EE5A53694369192EFFDCF55543313E25A3ABB6",
+      "source_bytes": 56902,
+      "public_bytes": 56580,
+      "source_physical_lines": 415,
+      "public_physical_lines": 415,
+      "redaction_marker_count": 1
+    },
+    {
+      "source_label": "confirmed_motivation",
+      "target_path": "07_manuscript_review/context/confirmed_motivation.md",
+      "source_sha256": "BB8405168B9E12401418A94EFA171A94B9BDF029B690A89B442247C3F7F53EC9",
+      "public_sha256": "BB8405168B9E12401418A94EFA171A94B9BDF029B690A89B442247C3F7F53EC9",
+      "source_bytes": 3349,
+      "public_bytes": 3349,
+      "source_physical_lines": 36,
+      "public_physical_lines": 36,
+      "redaction_marker_count": 0
+    },
+    {
+      "source_label": "confirmed_contribution",
+      "target_path": "07_manuscript_review/context/confirmed_contribution.md",
+      "source_sha256": "5E3B40B0EB064CA90AA03BA61CD11F562F64AACDB7D78AF50A2933CA9D1FA1A0",
+      "public_sha256": "5E3B40B0EB064CA90AA03BA61CD11F562F64AACDB7D78AF50A2933CA9D1FA1A0",
+      "source_bytes": 5039,
+      "public_bytes": 5039,
+      "source_physical_lines": 42,
+      "public_physical_lines": 42,
+      "redaction_marker_count": 0
+    },
+    {
+      "source_label": "revision_control_active",
+      "target_path": "07_manuscript_review/context/revision_control_active.txt",
+      "source_sha256": "35203C87DF88A55E9CCADD949B2FF72E2A0885DEBB42AB09009A756A4F2AF0B9",
+      "public_sha256": "9C894FAD6733517DED638586A4203F75A58B2EC1534085D3BBA702B2B06974EA",
+      "source_bytes": 15844,
+      "public_bytes": 15841,
+      "source_physical_lines": 133,
+      "public_physical_lines": 133,
+      "redaction_marker_count": 1
+    },
+    {
+      "source_label": "project_AGENTS",
+      "target_path": "07_manuscript_review/guidance/project_AGENTS_limited_redaction.md",
+      "source_sha256": "537088340F82BE9E2543B88C9F09FDD9807F85107FD71B5AB12E391DD66D101B",
+      "public_sha256": "537088340F82BE9E2543B88C9F09FDD9807F85107FD71B5AB12E391DD66D101B",
+      "source_bytes": 5812,
+      "public_bytes": 5812,
+      "source_physical_lines": 71,
+      "public_physical_lines": 71,
+      "redaction_marker_count": 0
+    },
+    {
+      "source_label": "overall_instructions",
+      "target_path": "07_manuscript_review/guidance/overall_instructions_limited_redaction.txt",
+      "source_sha256": "3543931A58151F9026B7DC6378B6A162BF41E8FD6E3686B70DDFAEFB1377CA5A",
+      "public_sha256": "913BD2EEE55B3B184EDB9EC2A3B714265170116DD260592B966219870C1AD14A",
+      "source_bytes": 4520,
+      "public_bytes": 4401,
+      "source_physical_lines": 6,
+      "public_physical_lines": 6,
+      "redaction_marker_count": 2
+    },
+    {
+      "source_label": "codex_execution_baseline",
+      "target_path": "07_manuscript_review/guidance/codex_execution_baseline_limited_redaction.txt",
+      "source_sha256": "BE937A77F9768E48A07FD4655DA0C75241E23A36B6BC238A90EE60AB66CCB1A1",
+      "public_sha256": "0446E2237D4D33AE14A520FFAB6DBB246FAD7F7B121651DDC5FCFC2D848F3097",
+      "source_bytes": 26467,
+      "public_bytes": 26215,
+      "source_physical_lines": 264,
+      "public_physical_lines": 264,
+      "redaction_marker_count": 9
+    },
+    {
+      "source_label": "academic-humanizer_SKILL",
+      "target_path": "07_manuscript_review/guidance/academic-humanizer_SKILL.md",
+      "source_sha256": "E91DE4BD0193446D6A6F63499B56F096BC4162C80DC94A082526020D17D2003C",
+      "public_sha256": "E91DE4BD0193446D6A6F63499B56F096BC4162C80DC94A082526020D17D2003C",
+      "source_bytes": 7287,
+      "public_bytes": 7287,
+      "source_physical_lines": 103,
+      "public_physical_lines": 103,
+      "redaction_marker_count": 0
+    },
+    {
+      "source_label": "writing-conventions",
+      "target_path": "07_manuscript_review/guidance/writing-conventions.md",
+      "source_sha256": "FA4730F685A6EAD16DA09DFE167BB4A9F3A784DC93BCD86D730DBF7A5154D139",
+      "public_sha256": "FA4730F685A6EAD16DA09DFE167BB4A9F3A784DC93BCD86D730DBF7A5154D139",
+      "source_bytes": 3437,
+      "public_bytes": 3437,
+      "source_physical_lines": 61,
+      "public_physical_lines": 61,
+      "redaction_marker_count": 0
+    },
+    {
+      "source_label": "aigc-reduce_SKILL",
+      "target_path": "07_manuscript_review/guidance/aigc-reduce_SKILL.md",
+      "source_sha256": "C7ADA8E5678E8A8393667FE100BB0A73EF8AEC98C71053106C011E3C53D04401",
+      "public_sha256": "C7ADA8E5678E8A8393667FE100BB0A73EF8AEC98C71053106C011E3C53D04401",
+      "source_bytes": 7357,
+      "public_bytes": 7357,
+      "source_physical_lines": 124,
+      "public_physical_lines": 124,
+      "redaction_marker_count": 0
+    }
+  ]
+}
