@@ -1,0 +1,118 @@
+{
+  "change_set": "CS-10",
+  "title": "Control-file governance and routing freeze",
+  "status": "ACCEPTED_STATIC_VALIDATION",
+  "authorization_scope": "Current-session conditional approval for CS-10 only after read-only applicability verification",
+  "verified_against_public_review": {
+    "draft_pr": 3,
+    "head_commit": "02a8438aad0891fe3bed9bddffa46fdb6817042a",
+    "source_items_checked": 22,
+    "source_items_matching": 22,
+    "new_drift_detected": false
+  },
+  "allowed_targets": [
+    "AGENTS.md: English revision routing, authority and control-file governance only",
+    "paper/english_conversion_20260709/revision_control_active.txt: Authority and loading plus active-file maintenance relationship only",
+    "paper/Codex执行基线.txt: loading, authority and maintenance relationship only"
+  ],
+  "before_sha256": {
+    "AGENTS.md": "30DF8EC2A4D5D86FADCA42B1B502970643E4BA0BE12EC920C55D38C25C5F4E74",
+    "paper/Codex执行基线.txt": "35E2911E2C2D997076B161A98E67EF540DD8B78CA22FED9C08FD53D4D2C4797B",
+    "paper/english_conversion_20260709/revision_control_active.txt": "1893EE17DF0D5D9331C0983614DB92E817CA008759EC0C2B4B6B3D5CB67D295A"
+  },
+  "after_sha256": {
+    "AGENTS.md": "84399DB968B16AB36D499D3BCC36F90F08AF2F51E6101DF3EE0241F5DFEF161D",
+    "paper/Codex执行基线.txt": "023A66BF31C68B989AC2EA1CD6BC3E7C13D2FFAF211EC75883467FB45926940C",
+    "paper/english_conversion_20260709/revision_control_active.txt": "576B9A9F388299E349D5F65B265058EFDCE9488B9D8355FB2FA28F67EFB1B084"
+  },
+  "protected_before_sha256": {
+    "paper/总体指令.txt": "3543931A58151F9026B7DC6378B6A162BF41E8FD6E3686B70DDFAEFB1377CA5A",
+    "paper/english_conversion_20260709/revision_control.txt": "E8EEE9CB7978778F3D88F456F899AFB1F78404E3CFACB707872F1BF9F480F756",
+    ".claude/references/writing-conventions.md": "FA4730F685A6EAD16DA09DFE167BB4A9F3A784DC93BCD86D730DBF7A5154D139",
+    ".agents/skills/academic-humanizer/SKILL.md": "E91DE4BD0193446D6A6F63499B56F096BC4162C80DC94A082526020D17D2003C",
+    ".claude/skills/aigc-reduce/SKILL.md": "C7ADA8E5678E8A8393667FE100BB0A73EF8AEC98C71053106C011E3C53D04401",
+    "paper/english_edit/paper.qmd": "F639A54A650CA682B106B07F6F14EC3BD7E71879516A71B5944051BAEB7C901B",
+    "paper/english_edit/paper.html": "5071D39676F125340D3450E4D8727B6A760CB97FEA3EA837F059204B9FEAB0EE",
+    "preservation_word_master": "64954941E6CDAE40AD9E2099665829F4E03C7CB224AACFA39EF29D94002DEDDC",
+    "user_humanizer_skill": "70938F3CCE25970E1DED5FDD194B755C03F1E4E4FA76820958CE78F86B677B1A",
+    "codex_config": "1166282D5469A49FF9CAD05F4E267CCC78AFA8BAB7B0E3C12C2ADC7A4D109A74"
+  },
+  "before_authority_map": [
+    {
+      "file": "paper/总体指令.txt",
+      "role": "user-owned high-level authority",
+      "default_loaded": true,
+      "authority_for": "original article-wide requirements"
+    },
+    {
+      "file": "paper/Codex执行基线.txt",
+      "role": "execution outline, checklist and current status source",
+      "default_loaded": true,
+      "authority_for": "route, evidence boundaries, task status and acceptance checklist"
+    },
+    {
+      "file": "paper/english_conversion_20260709/revision_control_active.txt",
+      "role": "compact execution-state companion",
+      "default_loaded": true,
+      "authority_for": "current execution facts and unresolved decisions, synchronized to baseline"
+    },
+    {
+      "file": "paper/english_conversion_20260709/revision_control.txt",
+      "role": "historical and provenance archive",
+      "default_loaded": false,
+      "authority_for": "history and provenance only"
+    }
+  ],
+  "after_authority_map": [
+    {
+      "file": "AGENTS.md",
+      "role": "project-wide project-rule and control-governance authority",
+      "default_loaded": true,
+      "authority_for": "safety, naming, writing, file editing, default loading and control-file governance"
+    },
+    {
+      "file": "paper/english_conversion_20260709/revision_control_active.txt",
+      "role": "sole compact current execution-state source",
+      "default_loaded": true,
+      "authority_for": "latest current rules, artifact authority, scientific boundaries and unresolved decisions"
+    },
+    {
+      "file": "paper/总体指令.txt",
+      "role": "read-only user-owned higher-level authority",
+      "default_loaded": false,
+      "authority_for": "original article-wide requirements; conditionally read on change, conflict or provenance need"
+    },
+    {
+      "file": "paper/Codex执行基线.txt",
+      "role": "on-demand detailed execution plan, checklist and reference",
+      "default_loaded": false,
+      "authority_for": "task-specific detailed planning and acceptance reference, not ordinary current state"
+    },
+    {
+      "file": "paper/english_conversion_20260709/revision_control.txt",
+      "role": "historical and provenance archive",
+      "default_loaded": false,
+      "authority_for": "history and provenance only"
+    }
+  ],
+  "validation": {
+    "kind": "corrected static acceptance only",
+    "tests_total": 17,
+    "tests_passed": 17,
+    "tests_failed": 0,
+    "model_tests_run": 0,
+    "initial_false_failure_root_cause": "The public baseline snapshot was privacy-redacted while the local baseline was initially compared raw.",
+    "corrected_comparison": "Applied the same privacy normalization in memory; the protected scientific and acceptance region matched line for line with zero differences.",
+    "accepted_findings": [
+      "Ordinary English revision defaults to AGENTS.md plus revision_control_active.txt.",
+      "revision_control_active.txt is the sole compact current execution-state source.",
+      "总体指令.txt remains read-only higher-level authority and is conditionally loaded.",
+      "Codex执行基线.txt is an on-demand plan, checklist and reference, not a default-loaded current-state authority.",
+      "Full bidirectional current-state synchronization is removed.",
+      "CS-03 and CS-04 remain intact.",
+      "Scientific content, evidence boundaries, counterexamples, reporting requirements and acceptance records remain intact.",
+      "Manuscript files, Word baseline, Skills, model configuration, history archive and active migration map remain unchanged."
+    ]
+  },
+  "rollback": "Apply CS-10.rollback.patch to the three authorized targets only. Do not use the CS-01 rollback patch, force push, hard reset or file deletion."
+}
