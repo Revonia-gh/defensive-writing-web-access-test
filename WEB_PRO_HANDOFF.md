@@ -1,5 +1,7 @@
 # Web GPT-5.6 Pro 复核交接
 
+> Historical handoff for the 2026-08-11 control-stack review. For the current English manuscript, Chinese thesis, language status, and next-step prompt, use [`07_manuscript_review/HANDOFF.md`](07_manuscript_review/HANDOFF.md).
+
 请复核公开仓库 [`Revonia-gh/defensive-writing-web-access-test` 的 Draft PR #3](https://github.com/Revonia-gh/defensive-writing-web-access-test/pull/3)。本轮重点不是重做原审核，而是判断 CS-01、CS-03、CS-04 执行后发生的规则栈漂移，以及是否还需要一个最小的新 ChangeSet。
 
 ## 必读顺序

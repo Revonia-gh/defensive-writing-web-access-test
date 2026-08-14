@@ -6,7 +6,7 @@ Open and read this public review packet:
 
 <https://github.com/Revonia-gh/defensive-writing-web-access-test/tree/agent/add-runtime-evidence/07_manuscript_review>
 
-Start with `PACKAGE_INDEX.md` and follow its reading order. The manuscript to review is `manuscript/paper_current_limited_redaction.qmd`. Treat the packet as the complete text-review snapshot. Do not ask for the excluded Word, HTML, or image payloads unless a specific conclusion truly depends on visual evidence.
+Start with `HANDOFF.md`, then follow `PACKAGE_INDEX.md`. Review `manuscript/paper_current_limited_redaction.qmd` as the current English text, use `manuscript/paper_current_limited_redaction.html` to check the rendered reading experience, and consult `manuscript/chinese_thesis_limited_redaction.docx` when the English meaning or evidence sequence is unclear.
 
 ## Role and objective
 
@@ -17,7 +17,7 @@ Review the manuscript independently for:
 - unclear, awkward, or imprecise English;
 - vocabulary, collocation, syntax, referents, and terminology consistency;
 - repetition between Results, Discussion, and Conclusion;
-- excessive defensive writing, repeated caveats, formulaic transitions, and generic AI-like phrasing;
+- excessive defensive writing, repeated caveats, formulaic transitions, coined or abstract labels, and generic AI-like phrasing;
 - statements that are too strong, too weak, or unsupported by the supplied evidence.
 
 Give both editorial advice and concrete revised English. Do not merely score or summarize the draft.
@@ -61,7 +61,7 @@ Do not rewrite the entire QMD in the first response and do not edit GitHub. Prod
 2. **Reconstructed argument**: state the paper's question, evidence chain, main result, contribution, and boundary in your own words. This tests whether the argument is intelligible.
 3. **Priority matrix**: list only high- and medium-priority issues, with section, exact location or full source sentence, problem type, scientific risk, and recommended action.
 4. **Section-by-section audit**: Title, Abstract, Introduction, Results, Discussion, Conclusion, Methods, tables/captions, back matter, and references. Distinguish logic/content organization from language-level defects.
-5. **Concrete revision set**: select the 10–20 highest-impact passages. For each, give:
+5. **Concrete revision set**: select no more than 10 high-impact passages. For each, give:
    - complete original sentence or paragraph;
    - precise diagnosis;
    - complete revised English passage;
@@ -76,4 +76,4 @@ Explain the review in concise Chinese; quote the original manuscript and provide
 
 Revise the manuscript section by section in this order: Title and Abstract, Introduction, Results, Discussion, Conclusion, Methods, tables and captions, then back matter. Use the same original/diagnosis/revision/reason/evidence-impact format and maintain a cumulative change log. If the response is too long, deliver coherent section batches rather than abbreviating passages or dropping verification.
 
-Run one residual audit only after the agreed revisions are complete. Check claim-evidence fidelity, necessary limitations, repeated caveats, terminology, QMD integrity, citation preservation, and any newly introduced facts or uncertainty. Do not enter an open-ended cycle of detector scoring, repeated rewriting, or stylistic churn.
+Run one residual audit only after the agreed revisions are complete. Check claim-evidence fidelity, necessary limitations, repeated caveats, terminology, QMD integrity, citation preservation, and any newly introduced facts or uncertainty. Do not enter an open-ended cycle of detector scoring, repeated rewriting, or stylistic churn. Do not edit figures or the Chinese Word copy.

@@ -1,31 +1,30 @@
-# Web independent-review packet
+# Current manuscript review packet
 
 ## Snapshot status
 
-This directory is a text-only, limited-redaction snapshot prepared on 2026-08-11 after the user paused local English-manuscript revision. It preserves the latest draft for independent review; it does not imply that the language, logic, or argument has been accepted.
+This directory contains the limited-redaction manuscript review package updated on 2026-08-14. Begin with [`HANDOFF.md`](HANDOFF.md), which records the current revision state, verified artifacts, scientific boundaries, and rollback route.
 
-Canonical manuscript copy:
+Current manuscript artifacts:
 
-- File: [`manuscript/paper_current_limited_redaction.qmd`](manuscript/paper_current_limited_redaction.qmd)
-- Local source SHA-256 at capture: `255972EF1668F556C08575B7554D7F00A43D9F3CAEABE68537392C86303E48A3`
-- Public Git-blob SHA-256 after LF normalization: `EE1D232282B1832DED8A124306EE5A53694369192EFFDCF55543313E25A3ABB6`
-- Physical lines: 415
+- [`manuscript/paper_current_limited_redaction.html`](manuscript/paper_current_limited_redaction.html): self-contained English preview with embedded figures.
+- [`manuscript/paper_current_limited_redaction.qmd`](manuscript/paper_current_limited_redaction.qmd): authoritative public review text and QMD structure.
+- [`manuscript/chinese_thesis_limited_redaction.docx`](manuscript/chinese_thesis_limited_redaction.docx): complete Chinese thesis copy for checking meaning, evidence sequence, tables, and original wording.
 
-Only the author identity and strictly private paths or identifiers were redacted. Scientific details, sample identifiers, numerical results, citations, references, qualifications, and the current wording were retained.
+Only identity, institution, student identifier, account/path metadata, and access secrets are within the redaction scope. Scientific details, sample identifiers, numerical results, citations, references, evidence boundaries, and scholarly authors are retained.
 
 ## Recommended reading order
 
-1. [`manuscript/paper_current_limited_redaction.qmd`](manuscript/paper_current_limited_redaction.qmd): current manuscript wording and QMD structure.
-2. [`context/confirmed_motivation.md`](context/confirmed_motivation.md): confirmed research motivation and argument sequence.
-3. [`context/confirmed_contribution.md`](context/confirmed_contribution.md): confirmed contribution, evidence, missing evidence, and claim limits.
-4. [`context/revision_control_active.txt`](context/revision_control_active.txt): the only compact current execution-state source.
-5. [`guidance/project_AGENTS_limited_redaction.md`](guidance/project_AGENTS_limited_redaction.md): project hard constraints and governance.
-6. [`guidance/academic-humanizer_SKILL.md`](guidance/academic-humanizer_SKILL.md): primary procedure for conservative academic-language revision.
-7. [`guidance/writing-conventions.md`](guidance/writing-conventions.md): project-specific English and disciplinary conventions.
-8. [`guidance/overall_instructions_limited_redaction.txt`](guidance/overall_instructions_limited_redaction.txt): high-level original requirements, for conflict tracing rather than routine loading.
-9. [`guidance/codex_execution_baseline_limited_redaction.txt`](guidance/codex_execution_baseline_limited_redaction.txt): execution history and checklist; it is not a second current-state authority.
-10. [`guidance/aigc-reduce_SKILL.md`](guidance/aigc-reduce_SKILL.md): supporting diagnostic material only. Its detector-oriented or fixed-change heuristics must not override scientific fidelity or require a target rewrite percentage.
-11. [`candidate_source_manifest.json`](candidate_source_manifest.json): source/public hashes, byte counts, line counts, and redaction provenance.
+1. [`HANDOFF.md`](HANDOFF.md): current state, verified artifacts, boundaries, pending work, and rollback.
+2. [`manuscript/paper_current_limited_redaction.html`](manuscript/paper_current_limited_redaction.html): readable English preview.
+3. [`manuscript/paper_current_limited_redaction.qmd`](manuscript/paper_current_limited_redaction.qmd): current English wording and QMD structure.
+4. [`manuscript/chinese_thesis_limited_redaction.docx`](manuscript/chinese_thesis_limited_redaction.docx): complete Chinese thesis reference copy.
+5. [`context/confirmed_motivation.md`](context/confirmed_motivation.md) and [`context/confirmed_contribution.md`](context/confirmed_contribution.md): confirmed argument and contribution.
+6. [`context/revision_control_active.txt`](context/revision_control_active.txt): the only compact current execution-state authority.
+7. [`guidance/project_AGENTS_limited_redaction.md`](guidance/project_AGENTS_limited_redaction.md): non-negotiable project rules.
+8. [`guidance/academic-humanizer_SKILL.md`](guidance/academic-humanizer_SKILL.md) and [`guidance/writing-conventions.md`](guidance/writing-conventions.md): conservative academic-language guidance.
+9. [`guidance/overall_instructions_limited_redaction.txt`](guidance/overall_instructions_limited_redaction.txt) and [`guidance/codex_execution_baseline_limited_redaction.txt`](guidance/codex_execution_baseline_limited_redaction.txt): provenance and an on-demand checklist, not competing current-state authorities.
+10. [`guidance/aigc-reduce_SKILL.md`](guidance/aigc-reduce_SKILL.md): supporting diagnostic material only.
+11. [`candidate_source_manifest.json`](candidate_source_manifest.json): source/public hashes, sizes, line counts, and redaction provenance.
 
 ## Authority map for review
 
@@ -42,9 +41,10 @@ If two files appear to conflict, preserve scientific facts and evidence boundari
 
 This packet supports an independent review of argument structure, paragraph logic, scientific English, terminology, concision, and defensive-writing patterns.
 
-- The rendered HTML, Word baseline, styles, images, and figure payloads are intentionally excluded. Figure captions and relative asset links remain in the QMD so their language and cross-references can still be reviewed.
+- The HTML is a self-contained preview. The QMD retains relative image links; the repository does not contain a separate image payload directory.
+- The Chinese Word file is provided for source comparison. Identity-bearing logos and signatures are blanked in the public copy; scientific figures are preserved.
 - The QMD YAML does not declare a bibliography or CSL file. The current numbered reference list is embedded in the QMD.
-- No source manuscript, figure, Word file, Skill, or local control file was modified to create this packet.
+- No private source manuscript, figure, Word file, Skill, or original instruction file was modified to create this package.
 - Review in chat first. Do not edit the repository or treat recommendations as approved manuscript changes unless the user later gives explicit authorization.
 
 Use [`WEB_REVIEW_PROMPT.md`](WEB_REVIEW_PROMPT.md) as the handoff prompt.
