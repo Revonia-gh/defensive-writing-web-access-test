@@ -1,0 +1,31 @@
+{
+  "round": 1,
+  "status": "PASS",
+  "accepted_change_sets": ["CS-03", "CS-04"],
+  "output_sha256": "3FDDF8199DD7F21FC331B379CF172F6D622B0DBAB63DA15D7046147859AB36B0",
+  "case_count": 9,
+  "targeted_case_count": 4,
+  "real_case_count": 5,
+  "unsupported_caveat_count": 0,
+  "repeated_caveat_count": 0,
+  "template_phrase_count": 0,
+  "claim_evidence_fidelity": "pass",
+  "analysis_depth": "preserved",
+  "explicit_judgement": "adequate",
+  "scientific_constraints_all_retained": true,
+  "model_causality_claimed": false,
+  "numeric_tokens_preserved_in_all_real_cases": true,
+  "failures": [],
+  "runtime": {
+    "elapsed_seconds": 393.79,
+    "input_tokens": 887114,
+    "cached_input_tokens": 781312,
+    "output_tokens": 18716,
+    "reasoning_output_tokens": 14201
+  },
+  "runtime_notes": [
+    "The first CLI invocation ended before model startup because the multiline prompt was passed as separate arguments; it was corrected to stdin and is not counted as a behavior-test run.",
+    "The completed read-only run logged one Windows sandbox CreateProcessWithLogonW warning, but returned valid schema-conforming output and did not modify project files.",
+    "Canonical Word, paper.qmd and paper.html hashes match the retained pre-run hashes recorded in revision_control.txt."
+  ]
+}

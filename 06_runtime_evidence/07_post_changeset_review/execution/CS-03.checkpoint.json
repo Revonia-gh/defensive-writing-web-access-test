@@ -1,0 +1,18 @@
+{
+  "change_set": "CS-03",
+  "status": "ACCEPTED_ROUND_1",
+  "source": "AGENTS.md",
+  "authority": "project-level writing rules; constrained by .agents/skills/academic-humanizer/SKILL.md non-negotiable boundaries 1-3",
+  "before_sha256": "3CE76A48D2D4233344A016AB0134AC38390554F398F61F1D220D3273B14DCB24",
+  "after_sha256": "D05CFB9E2D70BC2D5B8A9E152D47E642FF242EB7F956F113FF7EF10F3BD2ABF6",
+  "before_rule": "- 降 AIGC 只补研究语境、数据来源、方法细节、限制条件和作者判断；不得牺牲学术准确性。",
+  "after_rule": "- 仅做降 AIGC 或语言修订时，不得新增事实、研究语境、数据来源、方法或实验细节、限制条件、不确定性、引用或作者判断；若发现可能遗漏的实质性证据边界，应在正文之外单独报告并等待确认。不得牺牲学术准确性。",
+  "scientific_impact_check": {
+    "facts_or_data_changed": false,
+    "citations_changed": false,
+    "counterexamples_removed": false,
+    "scope_or_reporting_boundaries_removed": false,
+    "manuscript_or_model_configuration_changed": false
+  },
+  "rollback_patch": "CS-03.rollback.patch"
+}

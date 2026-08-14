@@ -1,0 +1,70 @@
+{
+  "source": "E:\\sea life\\[PERSON_NAME] 5020_2\\我的资料库\\私人资料库\\大创相关\\paper\\english_conversion_20260709\\draft\\meiling_palaeoprotein_preservation_manuscript_expanded_faithful_with_revised_figures.docx",
+  "candidate": "C:\\Users\\[LOCAL_USER]\\.codex\\visualizations\\2026\\07\\31\\019fb709-3935-7a83-8c8d-4593ff9e67c5\\english_aigc_humanize_20260804\\humanized_candidate_exact.docx",
+  "source_sha256": "64954941e6cdae40ad9e2099665829f4e03c7cb224aacfa39ef29d94002deddc",
+  "candidate_sha256": "5ea3ad3250c498a59b2243cdcdbc0b348652849d786dafa33e8702e3e0af10f0",
+  "source_bytes": 11189258,
+  "candidate_bytes": 11188947,
+  "changed_paragraphs": [
+    7,
+    9,
+    40,
+    44,
+    46,
+    49,
+    59,
+    60,
+    61,
+    62,
+    64,
+    65,
+    66
+  ],
+  "source_word_count": 6305,
+  "candidate_word_count": 6169,
+  "style_drift": [],
+  "number_drift": [],
+  "removed_pattern_hits": [],
+  "inflated_pattern_hits": [],
+  "first_person_hits": [],
+  "zip": {
+    "source_only_members": [],
+    "candidate_only_members": [],
+    "changed_members": [
+      "word/document.xml"
+    ],
+    "media_identical": true,
+    "media_count": 20,
+    "bad_member": null
+  },
+  "drawings": {
+    "inline": 20,
+    "anchor": 0,
+    "blip": 20
+  },
+  "checks": {
+    "paragraph_count_unchanged": true,
+    "nonempty_paragraph_count_unchanged": true,
+    "changed_paragraphs_exact": true,
+    "paragraph_styles_unchanged": true,
+    "numeric_tokens_unchanged": true,
+    "superscript_runs_unchanged": true,
+    "italic_runs_unchanged": true,
+    "tables_unchanged": true,
+    "inline_shapes_unchanged": true,
+    "references_unchanged": true,
+    "figure_captions_unchanged": true,
+    "zip_members_unchanged": true,
+    "zip_integrity_pass": true,
+    "media_identical": true,
+    "drawing_structure_unchanged": true,
+    "removed_patterns_absent": true,
+    "inflated_patterns_absent": true,
+    "first_person_absent": true,
+    "em_dash_absent": true,
+    "hard_rule_terms_absent": true,
+    "paragraph_44_grammar_gate": true,
+    "introduction_remains_three_paragraphs": true
+  },
+  "failures": []
+}

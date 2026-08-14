@@ -1,0 +1,145 @@
+Huannan karst palaeoprotein paper - active revision control
+Created: 2026-08-11
+Updated: 2026-08-14 after one bounded language audit replaced unclear or self-invented phrasing, reduced repeated defensive framing outside the Discussion limitations subsection, rendered and validated the English HTML, and prepared a limited-redaction GitHub package with the full Chinese thesis Word; CS-10 continues to govern control-file authority and loading.
+Scope: current execution rules, manuscript facts and unresolved decisions only.
+
+Authority and loading
+
+- paper\总体指令.txt is the user-owned higher-level authority. Its current SHA256 is F09A4D3A68193BF7800970CEBFFCBA1BE0DA7D92B94B8558B841F1B6651E82CC after the user's 2026-08-13 instruction was appended verbatim. Read it when its version or hash changes, when a rule conflicts, when tracing an original user requirement, or when this active file explicitly directs it; do not edit it without an explicit user instruction.
+- Project AGENTS.md is authoritative for project-wide safety, naming, writing and file-editing rules.
+- This file is the sole compact current execution-state source for ordinary English revision.
+- paper\Codex执行基线.txt is an on-demand detailed execution plan, checklist and reference. It is not a default-loaded current-state authority and does not require full bidirectional synchronization with this file.
+- revision_control.txt is the untouched 432-line historical and provenance archive, SHA256 E8EEE9CB7978778F3D88F456F899AFB1F78404E3CFACB707872F1BF9F480F756.
+- Ordinary English revision uses AGENTS.md and this file before the authorised manuscript target. Read 总体指令.txt, Codex执行基线.txt or revision_control.txt only under the conditions above or when tracing an earlier decision, hash, artifact or provenance claim.
+- The migration map is revision_control_active_mapping.json. Absence from this active file does not authorize deletion of historical material.
+
+1. Fixed objective
+
+Convert the Chinese manuscript into a publishable English research article without mechanical translation or unsupported compression. Judge deletion and shortening against the scientific argument, data support and target-journal style.
+
+2. Current manuscript artifacts
+
+2.1 Preservation Word master
+
+- Path: paper\english_conversion_20260709\draft\meiling_palaeoprotein_preservation_manuscript_expanded_faithful_with_revised_figures.docx
+- SHA256: 64954941E6CDAE40AD9E2099665829F4E03C7CB224AACFA39EF29D94002DEDDC
+- Status: read-only preservation baseline after FIG19_EMBEDDED_WORD_QA_PASS; 42 sequential references, 20 inline figures and no floating figures.
+- Do not treat this Word file as containing the later Quarto evidence-role revision. Do not synchronize or overwrite it without separate user authorization and the docx lifecycle.
+
+2.2 Current editable review milestone
+
+- Source: paper\english_edit\paper.qmd, SHA256 52E17C48CB75111ECE20096E1958D72667CF2534DE85500F393E2DB35480AFDE.
+- Render: paper\english_edit\paper.html, SHA256 8D3A93262476C27435E7E70B67830635B7CCE0C5D2EF763E26C8850B55192A7A.
+- Supporting style: paper\english_edit\styles.css; media are under paper\english_edit\assets\media.
+- Render tool: official portable Quarto 1.10.18 at <USER_HOME>\.codex\tools\quarto-1.10.18\bin\quarto.exe; installed in isolation without changing PATH.
+- Current revised figure assets: image17.png SHA256 6B505A48751CD68DBDDA51BE2C30DBB1A992FED56E7C1E98FCCD9CBFEC96B65D; image18.png SHA256 0572812CFDB46C74B98024C5AF2E6780F8FD51C43682B27658FE359DE11B5380; image19.png SHA256 02C65C57A01CDED5FE4DB4C87E7B4CB0BA32FBB690FF87D081486F96B4B249F5; image20.png SHA256 B6BE9D5AF13DED538DE06EDBEE1D4327D40B64380BB9A57DED03C62E8EAE68CE.
+- Status: the 2026-08-14 clarity and defensive-writing pass is rendered and statically validated. The revised English Word output remains deferred.
+- Public review package: 07_manuscript_review on branch agent/add-runtime-evidence in Draft PR #3. The public English QMD SHA256 is 0D28B2ADE30839E6409889F2AB50F065B90A8D6C2BDEAD6C6E114903E7B0B1AD; the self-contained HTML SHA256 is D9CFABD7E1D55688082359BD7FAFF613C1DAB75CD9AD52979FE2FD33B4240D27; and the limited-redaction Chinese thesis Word SHA256 is 36C575960DEC6365555D77EFA3CBF536E79EA0EEE3B937ED2B0E604F7F9147BB. These distribution copies do not replace the canonical local sources.
+
+2.3 Evidence sources
+
+- Resolve the project root from the current workspace; do not hard-code a path from chat history.
+- Use the project literature-notes directory and PDF-originals directory identified by AGENTS.md.
+- Treat older Word drafts, temporary packages, scratch outputs and revision_control.txt execution blocks as provenance, not automatic manuscript targets.
+
+3. Fixed argument and scientific boundaries
+
+3.1 Manuscript logic
+
+- The Introduction retains three parts: ancient-protein importance; collagen/ZooMS and FTIR screening context, especially teeth or dentine; transfer of proposed FTIR screening ranges to a subtropical karst setting.
+- Discussion and Conclusion must not repeat the same argument. The Conclusion states the supported judgement once.
+- The controlling purpose follows the Chinese final thesis: evaluate the applicability of existing FTIR-ATR prescreening criteria in the Meiling-Zhaoyangshan subtropical karst assemblage and use the result to refine candidate ranking and exclusion.
+- The user selected Route Alpha with Route Beta's logical sequence. Retain the descriptive overlap of the two literature reference values, but answer AmI/P ranking and IRSF exclusion separately before interpreting their overlap and the comparative MALDI discordance.
+- The confirmed working title is Evaluating FTIR-ATR Prescreening Criteria for Palaeoprotein Preservation in a Subtropical Karst Assemblage.
+- Bone-mineral recrystallisation and collagen-fibre confinement are separate literature-supported mechanisms; neither was measured in the project specimens. Do not label the project evidence as a recrystallisation trap.
+
+3.2 Dataset and screening scope
+
+- The filtered FTIR analytical set contains 118 records: 36 bone, 39 dentine and 43 enamel; 104 are Meiling-Zhaoyangshan records. The excluded records remain provenance evidence and must not be silently restored.
+- AmI/P is limited to within-dataset, within-tissue candidate ranking. It is not a regional, cross-taxon or universal pass/fail criterion.
+- Kontopoulos et al.'s Am/P 0.02 and IRSF 4.2 values were calibrated for different molecular targets. The present implementation uses 1650/1035 and (565 + 605)/595 with >0.02 and <4.2; these differences must be reported transparently.
+- The three local enamel records meeting both reference values are a descriptive overlap. The overlap is neither a previously validated joint collagen criterion nor an indicator invented by this project.
+- IRSF and C/P are complementary mineral-alteration evidence and do not determine peptide presence. PCA does not define a single monotonic preservation axis.
+- No Meiling-Zhaoyangshan fossil has local MALDI-TOF-MS evidence. ZX-3505, ZX-1153 and other local candidates cannot be called collagen-positive before direct testing.
+
+3.3 Comparative evidence roles
+
+- Modern Ovis sp. dentine is a positive process reference.
+- The project specimen is catalogued as “洞熊 Ursus”, but the species is unclear. At first mention describe it as a fossil specimen catalogued as “cave bear” (*Ursus* sp.); later use project *Ursus* sp. The common-name phrase records the catalogue label only and must not be interpreted as a species identification.
+- Project *Ursus* sp. bone and dentine provide a within-project tissue comparison. The dentine FTIR and MALDI records derive from the same source specimen and tissue but were sampled separately; do not imply an identical analytical subsample. Provenance and age remain unresolved; do not infer locality, age or species, and do not identify the project specimen as *U. spelaeus*.
+- Published U. spelaeus bone-collagen positions are external marker-position anchors only. They are not a dentine reference, a modern bear reference or evidence identifying project material as U. spelaeus.
+- Crocodylidae osteoderms are altered mineral and analytical contrasts. Source-specimen mappings are CKPT1 (坡灰) = legacy `pohui` FTIR records = `CROC_PLATE_01`, and GLP-4 (坡叫环) = legacy `pohuan` FTIR records = `CROC_PLATE_02`; exact FTIR measurement-to-MALDI subsample equivalence is not assumed. The six FTIR records span AmI/P 0.026-0.033 and IRSF 3.97-4.33. The current reptile reference table contains one *Cyclura* and seven testudine entries but no Crocodylidae entry, so zero matches cannot establish collagen absence or validate AmI/P false positives.
+- Psittacosaurus sp. is a mineral-alteration extreme.
+- The two *Ovis* dentine MALDI records match 8/12 and 7/12 groups in the *Ovis aries* reference entry. Project *Ursus* bone and dentine each match 3/10 groups in the *U. arctos* reference entry. These are entry-specific match counts, not directly comparable peptide yields, recovery rates or a matched control series; neither result is a species identification.
+- The project *Ursus* enamel 3/8 output belongs to the implausible first-ranked *Eumetopias jubatus* entry and carries six contaminant flags. It is not an eight-group *Ursus* panel result and remains excluded from taxonomic interpretation.
+- The reptile reference CSV also contains duplicated marker-column names. Until a Crocodylidae entry and the duplicate-column structure are independently resolved, the Crocodylidae zero-match output is a reference-library limitation rather than biological negative evidence.
+- Table 1 QC peak counts use the shared m/z 500-3500 preprocessing range and S/N >= 3 rule. Comparison-entry denominators remain entry-specific, so the group counts are not a cross-taxon yield ranking.
+
+3.4 Contamination, blanks and reference coverage
+
+- No procedural, extraction or digestion blank was located. Post-acquisition contaminant-mass screening cannot localize contamination or substitute for process blanks.
+- The Ovis enamel-associated preparation matches 8/12 groups in the *Ovis aries* reference entry but lacks a tissue-isolation or preparation-purity record; it is not independent enamel-collagen evidence. Dentine/cementum carry-over and batch contamination remain possible.
+- The two Ovis dentine MALDI files map to the same catalogued source tooth/dentine and share one source-tissue FTIR measurement. The available metadata label them as separate records but do not establish whether they are spot, extraction or sampling replicates.
+- Instrument-platform details beyond the raw record, calibration-standard identity, matrix formulation, the meaning of 500 shots and centrifuge rotor/RCF remain unconfirmed.
+
+3.5 Literature and figure interpretation
+
+- Every added reference requires a DOI, publisher or journal page, PubMed or another authoritative trace. Millipore TN226 remains a technical note, not a Chinese [R] entry.
+- The current 44-reference metadata and adjacent-claim audit is paper\english_edit\paper_rewriting_output\citation_quality_audit.md. Its current section supersedes the retained 2026-08-04 automated report in the same file.
+- The removed in-press ref. 34 must not be reinstated without DOI/volume/issue/pages, a publisher or CNKI record, or formal acceptance proof.
+- The 2025 Hualongdong study removes an unsafe first-regional-study claim.
+- The 2026 Ursidae enamel LC-MS/MS dataset is a tissue-and-platform boundary and must not substitute for a dentine MALDI reference.
+- de Torres et al. (2001), DOI 10.1002/chir.1070, concerns amino-acid racemization and geochemistry in bear dentine; it is not MALDI or ZooMS evidence and cannot fill the Ursidae dentine MALDI gap.
+- Miles and Ghelashvili (1999) supports thermal stabilization by confinement within a collagen fibre lattice. It does not establish collagen confinement in an apatite framework or reduced extraction access.
+- TN226 supplies general manufacturer guidance for ZipTip C18/C4 fractionation. The project's 80% acetonitrile conditioning and 40% acetonitrile elution settings come from the project record and must not be attributed to TN226.
+- Do not repeat the Ursidae dentine MALDI search unless a new title, DOI, dataset or user-provided lead appears and explicitly offers locatable Ursidae dentine MALDI/PMF data.
+- Figs. 18-20 retain entry-specific match-count boundaries where a taxon-consistent entry exists, position-only overlap, no cross-species yield ranking, and no sequence or species-identification claim. Fig. 20 applies the same selected diagnostic m/z windows across rows; they are not category-specific reference panels.
+- The published B marker is COL1α2 484-498 in the SpecieScan method article and García-Vázquez et al.; this form is used in the manuscript and figures. The unmodified local mammal-reference CSV retains its legacy `COL1a2_484___499` column label as source provenance only.
+- Image or figure payload changes require separate user authorization.
+
+4. Execution rules
+
+- Before editing, identify the authorized target. The Quarto source is the current editable review milestone; the Word master is the preservation baseline. Do not synchronize them implicitly.
+- Read the authorized target and necessary Chinese source context before revising.
+- For language-only or AIGC reduction, do not add facts, research context, data sources, methods, experimental details, limitations, uncertainty, citations or author judgement. Report a newly noticed substantive evidence boundary outside the manuscript and wait for confirmation.
+- Preserve source-supported limitations, counterexamples, claim direction, evidential strength, taxonomic labels, sample IDs, numbers, thresholds, citations, figure/table mappings and evidence roles.
+- Use docx-aware structured XML tooling for authorized Word changes. Do not use crude string replacement.
+- Do not create multiple files with the same manuscript role. Temporary files remain temporary and require double confirmation before deletion.
+- Do not modify image content without user confirmation. Do not commit to Git unless the user explicitly asks.
+
+5. Required QA for a major execution
+
+- Record the authorized target, starting hash, files read, files modified and final hash.
+- Compare source and revision for claim direction, evidential strength, limitations, counterexamples, numbers, sample IDs, citations and evidence roles.
+- Check Introduction, Results, Discussion, Conclusion, references, captions, tables and terminology for internal consistency relevant to the changed scope.
+- Report any missing English coverage, unsupported claim, untraceable reference or unresolved figure/source mismatch.
+- Report original issue, evidence, exact change, risk, validation, retained files, deletion candidates and rollback.
+- Run one residual language audit after the first revision and then stop; do not enter repeated paraphrase loops.
+
+6. Current completion state and unresolved decisions
+
+- The 2026-08-13 user instruction supersedes the earlier acceptance of four retained cannot instances as a language target. The 2026-08-14 residual audit replaced phrases such as ranking axis, organic and mineral space, separate stratum and closest-candidate behaviour with direct descriptions. Defensive limitations remain concentrated in the Discussion limitations subsection, apart from standard method or declaration wording and unchanged reference titles. The detailed plan and checklist remain in paper\Codex执行基线.txt v1.9.
+- Table 1 now contains eight record-level rows linking source-tissue FTIR context to S/N >= 3 peak counts, named comparison-entry group counts, automated candidates and contaminant counts. Values were checked against the Chinese final thesis and the QC, Top1/Top10 and contaminant outputs. The same-source-specimen-and-tissue but separately sampled *Ursus* boundary and the CKPT1/GLP-4 mappings remain explicit.
+- Fig. 17 retains the verified Chinese-thesis distribution data and adds the IRSF 4.2 reference plus open rings for the three local enamel records. Fig. 18 reports matched marker peaks with project *Ursus* and Crocodylidae labels. Fig. 19 uses the reproducible Python output with independent base-peak normalisation, I' = log10(1 + 999I)/log10(1000), a moved bold panel label and consistent label weight. Fig. 20 preserves the accepted curves and numeric peak values while correcting only the project *Ursus* labels and B-marker interval. No GUI or Illustrator editing was used.
+- The two Crocodylidae records have zero matches across all eight included reptile entries; the entry-specific denominators are 11 for *Cyclura*, 25 for *Caretta* and *Chelonia*, and 18 for the remaining entries. Table 1 centralizes this result and states that its peak counts use the shared m/z 500-3500 QC range.
+- The focused follow-up accepted the three F-05 terminology corrections, adjusted F-06 by removing the unsupported cross-taxon marker-recovery series and the overstrong non-target-mass interpretation, and adjusted F-09 by removing repeated IRSF-retention conclusions while retaining the distinct role of the paired project *Ursus* records. It did not reopen the verified table, references, figures or closed evidence searches.
+- The confirmed route, title and core sample/evidence boundaries have been applied to paper.qmd. The SpecieScan interpretation was checked against the original method article; closest-candidate output, marker number and combination, known identity and contaminant burden are read together, with the remaining reference-coverage and blank limitations consolidated in Discussion. No new model-based test was run.
+- All 44 references were checked for bibliographic trace and support of the adjacent claim. The audit corrected morphology scope, collagen/enamel evidence separation, alternative preservation indicators, regional-setting attribution, collagen-fibre confinement and the TN226/project-procedure boundary.
+- The current QMD retains the unchanged 44-entry References block and Table 1, cites all 44 entries through 46 citation markers, and preserves the taxonomic, sample-ID, method-term, CKPT1/GLP-4 and separately sampled FTIR/MALDI boundaries. The successful Quarto 1.10.18 render passed static HTML QA: 20 figures, 20 captions, one table with eight data rows, 44 sequential references, 20 embedded image resources, no external local resource links, no replacement characters and no em or en dash characters.
+- The full Chinese thesis source remains unchanged at SHA256 C866089DBCEAC6DA1F16EA229F11E7FFF654CB8E25CD3B4B8AA0A62704C22C75. Its public Word copy preserves 593 XML paragraphs, eight tables, all package entries and 20 scientific images byte-for-byte; author, student, mentor and institution text, document-author metadata, three institution graphics and one handwritten signature were redacted. Word export retained 46 pages, and the public copy passed the OpenXML and privacy scans.
+- The preservation English Word master and the Quarto milestone intentionally differ. User review and separate authorization are required before producing a revised English Word version.
+- Submission still requires final author list and corresponding author, CRediT roles, funder/grant identifiers, repository choice and data/code accession, collection repositories and specimen accessions, sampling-permission identifiers, permitted acknowledgements, confirmed comparative Ursus provenance and age, instrument/calibration/matrix/shot and rotor/RCF details, and any process-blank or Ovis tissue-isolation record.
+- Select a target journal before final main-figure/Extended Data restructuring.
+- Further changes to Figs. 2 and 13-16, optional manual numeric labels for Fig. 19b and submission metadata remain unresolved. Existing older PaperSpine outputs and QA reports are historical and non-authoritative unless explicitly revalidated.
+- Overall status: GITHUB_LANGUAGE_UPDATE_RENDERED_AND_VALIDATED; the 52E17C48 QMD and 8D3A9326 HTML are the current local review milestone. The manuscript is not submission-ready until the unresolved metadata and direct local validation work are addressed.
+- Rollback for this language pass: restore paper.qmd from independent_english_revision_20260812\github_update_20260814\paper_before_8BA3C89B.qmd.bak and render HTML again. Figures, Table 1 and the References block were unchanged. Earlier rollback checkpoints remain historical provenance. Do not modify the rollback copies.
+
+7. Lifecycle and history
+
+- Do not delete any file, directory, branch, chat record, figure, Word draft, Markdown note, render page or extracted intermediate without double confirmation of the candidate set and exact paths.
+- revision_control.txt remains the complete pre-migration execution archive and must not be rewritten, shortened or deleted under CS-01.
+- Ordinary rounds update this active file only when current rules, artifact authority, scientific boundaries or unresolved decisions actually change. Do not mirror routine current state into Codex执行基线.txt or append execution narration.
+- For earlier hashes, intermediate files, tool failures, prior figure candidates or chronological provenance, consult revision_control.txt on demand.
+- 2026-08-11 control rebase: Route Alpha plus Route Beta logic, Title A and the “洞熊 Ursus” catalogue-label boundary supersede the earlier pure tissue-aware applicability-audit framing while retaining its valid evidence-role distinctions and claim limits.
+- 2026-08-11 cleanup after revalidation and second user confirmation: moved the Fig. 19 temporary Word file and three superseded candidate Markdown files (confirmed_motivation_20260811_candidate.md, confirmed_contribution_20260811_candidate.md and threshold_and_scope_alignment_20260805_candidate.md) to the Windows Recycle Bin. The reusable Ursidae evidence boundary and search stop condition were migrated before cleanup. No other historical output was removed.
+- 2026-08-11 stale-output cleanup after content revalidation and second user confirmation: moved paper\english_edit\paper_rewriting_output\final_paper\main.tex, paper\english_edit\qa and the misplaced root paper_rewriting_output directory to the Windows Recycle Bin. These contained one obsolete LaTeX draft, 12 obsolete QA files and three misplaced old workflow files. The live paper\english_edit\paper_rewriting_output directory and its canonical controls were retained.

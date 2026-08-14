@@ -1,0 +1,68 @@
+{
+    "package":  "CS-10 Web review evidence",
+    "change_set":  "CS-10",
+    "local_status":  "ACCEPTED_STATIC_VALIDATION",
+    "static_tests":  {
+                         "passed":  17,
+                         "total":  17,
+                         "model_tests":  0
+                     },
+    "comparison_baseline":  "../07_post_changeset_review/current_stack/",
+    "privacy_policy":  "Remove credentials, email, direct personal identifiers and private local paths; retain scientific project evidence.",
+    "items":  [
+                  {
+                      "label":  "post-CS-10 project AGENTS",
+                      "public_path":  "current_stack/project_AGENTS_post_cs10_limited_redaction.md",
+                      "local_source_sha256":  "84399DB968B16AB36D499D3BCC36F90F08AF2F51E6101DF3EE0241F5DFEF161D",
+                      "public_sha256":  "84399DB968B16AB36D499D3BCC36F90F08AF2F51E6101DF3EE0241F5DFEF161D",
+                      "public_bytes":  5749,
+                      "public_physical_lines":  71,
+                      "redaction_marker_count":  0
+                  },
+                  {
+                      "label":  "post-CS-10 active revision control",
+                      "public_path":  "current_stack/revision_control_active_post_cs10_limited_redaction.txt",
+                      "local_source_sha256":  "576B9A9F388299E349D5F65B265058EFDCE9488B9D8355FB2FA28F67EFB1B084",
+                      "public_sha256":  "B89E212AE3410E7C93A1DCC2DB350CEAD4FC164503CF85C3E0296868E446CF7F",
+                      "public_bytes":  12697,
+                      "public_physical_lines":  123,
+                      "redaction_marker_count":  1
+                  },
+                  {
+                      "label":  "post-CS-10 execution baseline",
+                      "public_path":  "current_stack/codex_execution_baseline_post_cs10_limited_redaction.txt",
+                      "local_source_sha256":  "023A66BF31C68B989AC2EA1CD6BC3E7C13D2FFAF211EC75883467FB45926940C",
+                      "public_sha256":  "CBF5B59EF2C75B2CAB1970A03A1ADB7E81FF21654AEEECAC69454219F69A55C0",
+                      "public_bytes":  23163,
+                      "public_physical_lines":  256,
+                      "redaction_marker_count":  11
+                  },
+                  {
+                      "label":  "CS-10 checkpoint",
+                      "public_path":  "execution/CS-10.checkpoint.limited-redaction.json",
+                      "local_source_sha256":  "C7468DA4052D125F8A1E6231F86A404AF091B3D69A0299479B12FC1BE6ABD9A7",
+                      "public_sha256":  "C7468DA4052D125F8A1E6231F86A404AF091B3D69A0299479B12FC1BE6ABD9A7",
+                      "public_bytes":  6369,
+                      "public_physical_lines":  118,
+                      "redaction_marker_count":  0
+                  },
+                  {
+                      "label":  "CS-10 rollback",
+                      "public_path":  "execution/CS-10.rollback.limited-redaction.patch",
+                      "local_source_sha256":  "E785BDA7B2D080767C6FFD1EFE8645BC6A5969A7407F0418B512D4FA35C1D512",
+                      "public_sha256":  "E785BDA7B2D080767C6FFD1EFE8645BC6A5969A7407F0418B512D4FA35C1D512",
+                      "public_bytes":  10146,
+                      "public_physical_lines":  80,
+                      "redaction_marker_count":  0
+                  },
+                  {
+                      "label":  "Web review handoff",
+                      "public_path":  "WEB_HANDOFF.md",
+                      "local_source_sha256":  null,
+                      "public_sha256":  "69DD9EFF2DD928BE87430ABE88E5B21526FA434A346178CE936F4D4E864FA68F",
+                      "public_bytes":  3044,
+                      "public_physical_lines":  53,
+                      "redaction_marker_count":  0
+                  }
+              ]
+}

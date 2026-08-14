@@ -1,0 +1,80 @@
+*** Begin Patch
+*** Update File: AGENTS.md
+@@
+ ## 英文化修订长期控制
+ 
+-- 普通英文修订默认只读取本文件和 `paper/english_conversion_20260709/revision_control_active.txt`；原 `revision_control.txt` 仅作历史与溯源档案，按需读取。
+-- `paper/总体指令.txt` 是用户维护的高层原始 authority，保持只读；仅在版本或哈希变化、规则冲突、主动追溯用户要求，或 active control 明确要求时完整读取。
+-- `paper/Codex执行基线.txt` 是按需读取的详细执行计划、checklist 与参考，不是普通修订的默认加载文件或 current-state authority；`revision_control_active.txt` 是唯一 compact current execution-state source。
++- 新对话依次完整读取 `paper/总体指令.txt`、`paper/Codex执行基线.txt` 和 `paper/english_conversion_20260709/revision_control_active.txt`；原 `revision_control.txt` 仅作历史与溯源档案，按需读取。
+ - 当前可编辑主稿为 `paper/english_edit/paper.qmd`，`paper.html`用于阶段检查；旧Word是只读保存基线，用户确认HTML阶段前不生成或同步新版Word。
+-- PaperSpine 的 `confirmed_*` 文件必须与 active control 记录的最新用户决定一致后才能继续正文修订；`progress.md` 的 Complete 仅表示旧流程工件存在，不能证明当前稿已完成。
++- 科学路线、标题、项目`Ursus`标签边界、图版授权和当前任务状态以执行基线为准；`revision_control_active.txt`同步执行事实和未决事项，二者冲突时先停下核对用户最新决定。
++- PaperSpine的`confirmed_*`文件必须与执行基线同步后才能继续正文修订；`progress.md`的Complete仅表示旧流程工件存在，不能证明当前稿已完成。
+ - 任何执行都必须回查用户最初提示词中的固定基准：引言三段式、图 3-8 的 *Ursus*/*Ovis* 对照问题、讨论结论去重复、参考文献逐条核验、Nature palaeoproteomics 风格、低 AI 痕迹。
+-- 未经用户明确批准的 ChangeSet，不得增加新的默认加载 control file。每条行为规则只设一个 authoritative source，其他文件仅引用、不复制完整规则；不得维持两个 current-state 文件的双向同步，已失效状态应替换或归档，单次维护优先只更新一个 Codex-owned control source。
+-- 删除 Word、Markdown、图片、渲染页、检查中间件前必须列清单并获得双重确认。
++- 每轮结束只更新一个控制文件；删除 Word、Markdown、图片、渲染页、检查中间件前必须列清单并获得双重确认。
+*** Update File: paper/english_conversion_20260709/revision_control_active.txt
+@@
+-Updated: 2026-08-11 after user confirmation of Route Alpha plus Route Beta logic, Title A and the project *Ursus* label boundary; CS-10 later froze control-file authority and loading.
++Updated: 2026-08-11 after user confirmation of Route Alpha plus Route Beta logic, Title A and the project *Ursus* label boundary.
+@@
+ Authority and loading
+ 
+-- paper\总体指令.txt is the read-only, user-owned higher-level authority. Read it when its version or hash changes, when a rule conflicts, when tracing an original user requirement, or when this active file explicitly directs it; do not load it merely because it exists.
+ - Project AGENTS.md is authoritative for project-wide safety, naming, writing and file-editing rules.
+-- This file is the sole compact current execution-state source for ordinary English revision.
+-- paper\Codex执行基线.txt is an on-demand detailed execution plan, checklist and reference. It is not a default-loaded current-state authority and does not require full bidirectional synchronization with this file.
++- paper\Codex执行基线.txt records the latest user-confirmed route, title, evidence boundaries, task status and acceptance checklist. This file is the compact execution-state companion and must remain consistent with that baseline.
+ - revision_control.txt is the untouched 432-line historical and provenance archive, SHA256 E8EEE9CB7978778F3D88F456F899AFB1F78404E3CFACB707872F1BF9F480F756.
+-- Ordinary English revision uses AGENTS.md and this file before the authorised manuscript target. Read 总体指令.txt, Codex执行基线.txt or revision_control.txt only under the conditions above or when tracing an earlier decision, hash, artifact or provenance claim.
++- Ordinary English revision reads 总体指令.txt, Codex执行基线.txt, AGENTS.md and this file before the authorised manuscript target. Read revision_control.txt only when tracing an earlier decision, hash, artifact or provenance claim, or when this file explicitly directs it.
+ - The migration map is revision_control_active_mapping.json. Absence from this active file does not authorize deletion of historical material.
+@@
+-- Ordinary rounds update this active file only when current rules, artifact authority, scientific boundaries or unresolved decisions actually change. Do not mirror routine current state into Codex执行基线.txt or append execution narration.
++- Ordinary rounds update this active file only when current rules, artifact authority, scientific boundaries or unresolved decisions actually change. Do not append routine execution narration.
+*** Update File: paper/Codex执行基线.txt
+@@
+-版本：2026-08-11 v1.4
+-用途：作为按需读取的详细执行计划、验收清单和参考；普通修订的当前状态以 revision_control_active.txt 为唯一 compact source。
+-性质：本文件是Codex工作副本，不属于普通英文修订的默认加载链，也不能替代、覆盖或反向修改用户保存的原始指令。
++版本：2026-08-11 v1.3
++用途：作为不依赖对话上下文的长期执行大纲、验收清单和状态记录。
++性质：本文件是Codex工作副本，可以随任务进展修订；它不能替代、覆盖或反向修改用户保存的原始指令。
+@@
+-规则：不得编辑、覆盖、重命名或删除。仅在版本或哈希变化、规则冲突、主动追溯用户要求，或 active control 明确要求时重新读取全文；发现变化时先重新对齐 active control，仅在本文件的详细计划或 checklist 也需调整且获得授权时更新本文件。
++规则：不得编辑、覆盖、重命名或删除。每个实质修订轮开始前重新读取并检查哈希；哈希变化时，以用户更新后的全文重新生成本基线，不沿用旧摘要代替新指令。
+@@
+-规则：该文件是普通修订的唯一 compact current execution-state source；本基线仅作按需详细计划、checklist 和参考，不与 active control 进行完整双向同步。原revision_control.txt仅作完整历史和溯源档案，按需读取。
++规则：该文件汇总当前执行事实与未决事项，必须与本基线保持一致；原revision_control.txt仅作完整历史和溯源档案，按需读取。
+@@
+-4. revision_control_active.txt 中记录的最新用户决定、科学边界和当前任务状态。
+-5. 项目AGENTS.md中的项目操作、安全和治理规则。
+-6. 本Codex执行基线中与当前任务有关的详细计划与checklist；旧英文稿、旧候选稿或Codex先前作出的假设只作参考。
++4. 本Codex执行基线中已经同步的用户决定、科学边界和当前任务状态。
++5. 项目AGENTS.md、revision_control_active.txt等操作与留痕规则；其中与后来用户决定冲突的旧路径、旧主稿或旧控制文件状态只作历史记录。
++6. 旧英文稿、旧候选稿或Codex先前作出的假设。
+@@
+-三、按需使用本基线时的检查
++三、每轮开始前的固定检查
+ 
+-1. 普通英文修订默认读取项目AGENTS.md和revision_control_active.txt；总体指令.txt、本执行基线和完整revision_control.txt仅按各自触发条件读取。
+-2. 当任务依赖总体指令或中文终稿，或 active control 指示其可能变化时，检查相应哈希；发现变化即暂停旧计划并重新对齐。
++1. 重读总体指令.txt、本执行基线、项目AGENTS.md和revision_control_active.txt；只有追溯旧决定、哈希或来源时才读取完整revision_control.txt。
++2. 检查总体指令和中文终稿哈希；发现变化即暂停旧计划并重新对齐。
+ 3. 明确本轮允许修改的目标文件、禁止修改的来源文件和输出阶段。
+-4. 任务需要详细执行计划或验收清单时，回看当前paper.html或paper.qmd并核对本基线的相关项目；不要求普通语言修订全文加载本文件。
++4. 回看当前paper.html或paper.qmd，逐项核对本基线的“未完成硬任务”。
+@@
+-1. 用户修改总体指令.txt、明确新决定、批准图版方案或改变输出阶段时，当前状态只更新到 revision_control_active.txt；仅在本文件的详细计划、checklist 或参考关系确需改变并获得授权时更新本文件。
++1. 每当用户修改总体指令.txt、明确新决定、批准图版方案或改变输出阶段时，更新本文件的版本、当前状态、验收项和变更日志。
+ 2. 不通过删除旧要求掩盖变更。已失效要求标注“已被YYYY-MM-DD用户指令替代”，并记录替代内容。
+-3. 只有显式使用或修改本基线的任务才根据真实文件和审计结果更新相关复选框；普通修订轮不做例行同步。
+-4. 对外汇报当前状态时以 revision_control_active.txt 为准；本文件只提供按需的详细计划和checklist，不能仅依据对话记忆。
++3. 每轮结束前根据真实文件和审计结果更新复选框，不凭计划标记完成。
++4. 对外汇报时以本文件的当前状态和验收项为准，不能仅依据对话记忆。
+@@
+ 2026-08-11 v1.3：用户确认两个PaperSpine候选文件；以确认后的动机和贡献替换旧canonical控制内容，通过贡献门控，并将下一状态更新为正文修订待执行。
+-2026-08-11 v1.4：执行CS-10，仅调整控制文件的默认加载、authority和维护关系；baseline改为按需详细计划与checklist，active control成为唯一compact current-state source，科学内容与验收记录未改。
+*** End Patch

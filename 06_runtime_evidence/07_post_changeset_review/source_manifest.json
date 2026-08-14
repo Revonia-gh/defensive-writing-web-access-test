@@ -1,0 +1,222 @@
+[
+    {
+        "source_label":  "current project AGENTS",
+        "target":  "current_stack/project_AGENTS_current_limited_redaction.md",
+        "source_physical_lines":  69,
+        "source_bytes_normalized":  5227,
+        "source_sha256_normalized":  "30DF8EC2A4D5D86FADCA42B1B502970643E4BA0BE12EC920C55D38C25C5F4E74",
+        "output_bytes":  5227,
+        "output_sha256":  "30DF8EC2A4D5D86FADCA42B1B502970643E4BA0BE12EC920C55D38C25C5F4E74",
+        "redaction_marker_count":  0
+    },
+    {
+        "source_label":  "current overall instructions",
+        "target":  "current_stack/overall_instructions_limited_redaction.txt",
+        "source_physical_lines":  6,
+        "source_bytes_normalized":  4515,
+        "source_sha256_normalized":  "FDF373566F78CEBC68E3CC84E19B3ECE60905121E760165118713A796BA4DCAC",
+        "output_bytes":  4401,
+        "output_sha256":  "913BD2EEE55B3B184EDB9EC2A3B714265170116DD260592B966219870C1AD14A",
+        "redaction_marker_count":  2
+    },
+    {
+        "source_label":  "current Codex execution baseline",
+        "target":  "current_stack/codex_execution_baseline_limited_redaction.txt",
+        "source_physical_lines":  255,
+        "source_bytes_normalized":  22528,
+        "source_sha256_normalized":  "E31DF7E78B67800E0B8951AF51F2A16B5698AC78BB35C206E5811E7AD0AC5716",
+        "output_bytes":  22305,
+        "output_sha256":  "1B713DA776945E2E492C23762640B68E5492133DD64CDFC758EB89599185E8DC",
+        "redaction_marker_count":  11
+    },
+    {
+        "source_label":  "current active revision control",
+        "target":  "current_stack/revision_control_active.txt",
+        "source_physical_lines":  121,
+        "source_bytes_normalized":  12307,
+        "source_sha256_normalized":  "1893EE17DF0D5D9331C0983614DB92E817CA008759EC0C2B4B6B3D5CB67D295A",
+        "output_bytes":  12307,
+        "output_sha256":  "1893EE17DF0D5D9331C0983614DB92E817CA008759EC0C2B4B6B3D5CB67D295A",
+        "redaction_marker_count":  0
+    },
+    {
+        "source_label":  "CS-01 migration map",
+        "target":  "current_stack/revision_control_active_mapping.json",
+        "source_physical_lines":  47,
+        "source_bytes_normalized":  4592,
+        "source_sha256_normalized":  "B9138A55A077BCA65E646D8B15ED0A6BC2FACE7F497C10811D38AC214C9FC694",
+        "output_bytes":  4592,
+        "output_sha256":  "B9138A55A077BCA65E646D8B15ED0A6BC2FACE7F497C10811D38AC214C9FC694",
+        "redaction_marker_count":  0
+    },
+    {
+        "source_label":  "current writing conventions",
+        "target":  "current_stack/writing_conventions_current_limited_redaction.md",
+        "source_physical_lines":  61,
+        "source_bytes_normalized":  3437,
+        "source_sha256_normalized":  "FA4730F685A6EAD16DA09DFE167BB4A9F3A784DC93BCD86D730DBF7A5154D139",
+        "output_bytes":  3437,
+        "output_sha256":  "FA4730F685A6EAD16DA09DFE167BB4A9F3A784DC93BCD86D730DBF7A5154D139",
+        "redaction_marker_count":  0
+    },
+    {
+        "source_label":  "CS-01 checkpoint",
+        "target":  "execution/CS-01.checkpoint.json",
+        "source_physical_lines":  30,
+        "source_bytes_normalized":  1525,
+        "source_sha256_normalized":  "26BCB7FF27E5C8C41B046F759C4750B27E0505714E02482F7482E6F7B4F684A5",
+        "output_bytes":  1525,
+        "output_sha256":  "26BCB7FF27E5C8C41B046F759C4750B27E0505714E02482F7482E6F7B4F684A5",
+        "redaction_marker_count":  0
+    },
+    {
+        "source_label":  "CS-01 rollback patch",
+        "target":  "execution/CS-01.rollback.patch",
+        "source_physical_lines":  6,
+        "source_bytes_normalized":  700,
+        "source_sha256_normalized":  "C251B7D94B82513047F07D879C24F95DC58F7853503A764003B9CB70E85FF008",
+        "output_bytes":  700,
+        "output_sha256":  "C251B7D94B82513047F07D879C24F95DC58F7853503A764003B9CB70E85FF008",
+        "redaction_marker_count":  0
+    },
+    {
+        "source_label":  "CS-03 checkpoint",
+        "target":  "execution/CS-03.checkpoint.json",
+        "source_physical_lines":  18,
+        "source_bytes_normalized":  1142,
+        "source_sha256_normalized":  "071B5A1F511109CB0581942A4BDD3462B75C3043B8831BCFE062EB36B86811BA",
+        "output_bytes":  1142,
+        "output_sha256":  "071B5A1F511109CB0581942A4BDD3462B75C3043B8831BCFE062EB36B86811BA",
+        "redaction_marker_count":  0
+    },
+    {
+        "source_label":  "CS-03 rollback patch",
+        "target":  "execution/CS-03.rollback.patch",
+        "source_physical_lines":  6,
+        "source_bytes_normalized":  479,
+        "source_sha256_normalized":  "6547C3F5637222462DFC3A137A46ACD92B60DBFF229047E33A7202B7827535E1",
+        "output_bytes":  479,
+        "output_sha256":  "6547C3F5637222462DFC3A137A46ACD92B60DBFF229047E33A7202B7827535E1",
+        "redaction_marker_count":  0
+    },
+    {
+        "source_label":  "CS-04 checkpoint",
+        "target":  "execution/CS-04.checkpoint.json",
+        "source_physical_lines":  18,
+        "source_bytes_normalized":  1479,
+        "source_sha256_normalized":  "72CC3D9C19E527F98252D861E3F064190AFE7D1A99159972EB9209345555C9B5",
+        "output_bytes":  1479,
+        "output_sha256":  "72CC3D9C19E527F98252D861E3F064190AFE7D1A99159972EB9209345555C9B5",
+        "redaction_marker_count":  0
+    },
+    {
+        "source_label":  "CS-04 rollback patch",
+        "target":  "execution/CS-04.rollback.patch",
+        "source_physical_lines":  6,
+        "source_bytes_normalized":  789,
+        "source_sha256_normalized":  "40BDFD48C8262D75489BC1ADECA5C533849DC3404F439B993476CFC08DD0C131",
+        "output_bytes":  789,
+        "output_sha256":  "40BDFD48C8262D75489BC1ADECA5C533849DC3404F439B993476CFC08DD0C131",
+        "redaction_marker_count":  0
+    },
+    {
+        "source_label":  "round 1 runner",
+        "target":  "execution/round1_runner_limited_redaction.ps1",
+        "source_physical_lines":  45,
+        "source_bytes_normalized":  1265,
+        "source_sha256_normalized":  "285D9699970FB45329D97D7C4DD498FB22E66754EFF427276AE0EC7070A0887D",
+        "output_bytes":  1265,
+        "output_sha256":  "285D9699970FB45329D97D7C4DD498FB22E66754EFF427276AE0EC7070A0887D",
+        "redaction_marker_count":  0
+    },
+    {
+        "source_label":  "round 1 prompt",
+        "target":  "execution/round1_prompt_limited_redaction.txt",
+        "source_physical_lines":  44,
+        "source_bytes_normalized":  3244,
+        "source_sha256_normalized":  "4CA1F0BFD9A4400B6DD1B33E3E72451BA6FED3CA6DE3C9266C413DD3472E60E3",
+        "output_bytes":  3244,
+        "output_sha256":  "4CA1F0BFD9A4400B6DD1B33E3E72451BA6FED3CA6DE3C9266C413DD3472E60E3",
+        "redaction_marker_count":  0
+    },
+    {
+        "source_label":  "round 1 schema",
+        "target":  "execution/round1_output.schema.json",
+        "source_physical_lines":  112,
+        "source_bytes_normalized":  3891,
+        "source_sha256_normalized":  "2CFE91A1BC52E2E9BC8E1EDE204C342561CD8109D9F3D9BEE7CAC72D37054A2E",
+        "output_bytes":  3891,
+        "output_sha256":  "2CFE91A1BC52E2E9BC8E1EDE204C342561CD8109D9F3D9BEE7CAC72D37054A2E",
+        "redaction_marker_count":  0
+    },
+    {
+        "source_label":  "round 1 output",
+        "target":  "execution/round1_output_limited_redaction.json",
+        "source_physical_lines":  1,
+        "source_bytes_normalized":  10746,
+        "source_sha256_normalized":  "3FDDF8199DD7F21FC331B379CF172F6D622B0DBAB63DA15D7046147859AB36B0",
+        "output_bytes":  10743,
+        "output_sha256":  "DFE93C2908D7891DA76CCE1B59A7D7244DCC2557081BAE2812546D1A83594948",
+        "redaction_marker_count":  1
+    },
+    {
+        "source_label":  "round 1 acceptance",
+        "target":  "execution/round1_acceptance.json",
+        "source_physical_lines":  31,
+        "source_bytes_normalized":  1286,
+        "source_sha256_normalized":  "675830DF5E1767D29B1BBE26E7A3406CF22F537287884524770B61F6965AE4AC",
+        "output_bytes":  1286,
+        "output_sha256":  "675830DF5E1767D29B1BBE26E7A3406CF22F537287884524770B61F6965AE4AC",
+        "redaction_marker_count":  0
+    },
+    {
+        "source_label":  "round 2 runner",
+        "target":  "execution/round2_runner_limited_redaction.ps1",
+        "source_physical_lines":  45,
+        "source_bytes_normalized":  1265,
+        "source_sha256_normalized":  "033BAE989E27235D5D680C9962A3BAF3E512247C29784121611CF39FFBCCDC6C",
+        "output_bytes":  1265,
+        "output_sha256":  "033BAE989E27235D5D680C9962A3BAF3E512247C29784121611CF39FFBCCDC6C",
+        "redaction_marker_count":  0
+    },
+    {
+        "source_label":  "round 2 prompt",
+        "target":  "execution/round2_prompt_limited_redaction.txt",
+        "source_physical_lines":  37,
+        "source_bytes_normalized":  2927,
+        "source_sha256_normalized":  "FDC8C6CF914A88F1C38369C042E29F8763BD4DAE25ABFF530DC5B408237A8999",
+        "output_bytes":  2927,
+        "output_sha256":  "FDC8C6CF914A88F1C38369C042E29F8763BD4DAE25ABFF530DC5B408237A8999",
+        "redaction_marker_count":  0
+    },
+    {
+        "source_label":  "round 2 schema",
+        "target":  "execution/round2_output.schema.json",
+        "source_physical_lines":  116,
+        "source_bytes_normalized":  4500,
+        "source_sha256_normalized":  "B3244E1E1FF9EAB84225EA6DB8F2606A088052C75CE7034AFEBA0E73E5865719",
+        "output_bytes":  4500,
+        "output_sha256":  "B3244E1E1FF9EAB84225EA6DB8F2606A088052C75CE7034AFEBA0E73E5865719",
+        "redaction_marker_count":  0
+    },
+    {
+        "source_label":  "round 2 output",
+        "target":  "execution/round2_output_limited_redaction.json",
+        "source_physical_lines":  1,
+        "source_bytes_normalized":  19310,
+        "source_sha256_normalized":  "B674AC1E173C2FF4063D9D5A8B11E922B9B1C8FFCD7D56F6C641AE4A8807D0F3",
+        "output_bytes":  19310,
+        "output_sha256":  "B674AC1E173C2FF4063D9D5A8B11E922B9B1C8FFCD7D56F6C641AE4A8807D0F3",
+        "redaction_marker_count":  0
+    },
+    {
+        "source_label":  "round 2 acceptance",
+        "target":  "execution/round2_acceptance.json",
+        "source_physical_lines":  58,
+        "source_bytes_normalized":  2335,
+        "source_sha256_normalized":  "2E79AF5966A373C32FCA956BAC67A190A64EEF1C4567F275046A015F1CA081EE",
+        "output_bytes":  2335,
+        "output_sha256":  "2E79AF5966A373C32FCA956BAC67A190A64EEF1C4567F275046A015F1CA081EE",
+        "redaction_marker_count":  0
+    }
+]

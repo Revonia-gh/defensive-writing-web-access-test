@@ -1,0 +1,352 @@
+---
+title: "Evaluating FTIR-ATR Prescreening Criteria for Palaeoprotein Preservation in a Subtropical Karst Assemblage"
+author:
+  - name: [AUTHOR]
+    affiliations:
+      - name: [SCHOOL REDACTED], [SCHOOL REDACTED], Nanjing, China
+lang: en
+format:
+  html:
+    embed-resources: true
+    toc: true
+    toc-depth: 3
+    toc-location: right
+    smooth-scroll: true
+    theme: cosmo
+    css: styles.css
+    fig-cap-location: bottom
+    page-layout: article
+    link-external-newwindow: true
+    html-math-method: katex
+execute:
+  enabled: false
+---
+
+# Abstract
+
+Ancient proteins can extend molecular analysis beyond the preservation range of most ancient DNA, yet rapid sample screening remains difficult in humid karst assemblages. We evaluated FTIR-ATR prescreening criteria in 57 mammalian fossils from the Meiling-Zhaoyangshan late Pleistocene cave locality in Liyang, eastern China, together with six comparative specimens. The 104 local FTIR records had a median AmI/P of 0.013 and IRSF values of 3.53-5.63. AmI/P distinguished higher-ranked candidates within each tissue class, placing ZX-3505 and ZX-1153 near the upper ends of their respective distributions. For a fossil specimen catalogued as "cave bear" (*Ursus* sp.), dentine and bone MALDI-TOF-MS preparations each matched 3/10 groups in the *U. arctos* reference entry; the corresponding IRSF values were 4.38 and 4.09. Two modern *Ovis* sp. dentine process-reference records matched 8/12 and 7/12 groups in the *O. aries* entry. Three local enamel records fell within both literature reference ranges. These results support ranking candidates by AmI/P within each tissue and using IRSF, C/P and carbonate peak position to assess mineral alteration. Direct peptide validation should begin with ZX-3505, ZX-1153 and stratified lower-ranked records.
+
+Keywords: palaeoproteomics; FTIR-ATR; MALDI-TOF-MS; ZooMS; dentine; bioapatite; karst diagenesis
+
+# Introduction
+
+Morphological characters remain central to palaeontological classification, but homology and phylogenetic relationships can be difficult to infer from morphology alone^1^. Ancient DNA supplied an independent molecular line of evidence after its first applications in historical and archaeological materials^2,3^, yet DNA is chemically fragile. Its survival is controlled by hydrolysis, oxidation, microbial activity, burial temperature and post-excavation handling. Quantitative decay work on dated *Dinornis* remains estimated a mitochondrial DNA half-life of about 521 years for 242 bp fragments at 13.1 °C, implying a rapid loss of amplifiable DNA under warm and humid conditions^4^. Type I collagen in mineralised tissues forms triple-helical fibrils within a bioapatite composite and can persist under favourable conditions^5-8^. Fossil proteomes can persist beyond the usual DNA time range, although their survival is strongly temperature-dependent^9^. Mineral-bound proteins can survive over deep time^10^. Enamel proteomes have resolved the phylogenetic position of early Pleistocene *Stephanorhinus* from Dmanisi, supported the placement of *Gigantopithecus blacki* as an early-diverging pongine, and identified informative dental proteomes in *Homo antecessor*^11-13^. Recent work on six Middle Pleistocene *Homo erectus* teeth from Zhoukoudian, Hexian and Sunjiadong further shows that ancient enamel proteins can preserve population-level information in Chinese subtropical and temperate contexts^14^. Bone and dentine from humid cave contexts require preservation assessment at the assemblage and tissue levels. A low-cost, minimally destructive screen can prioritise scarce fossils before mass spectrometry.
+
+Zooarchaeology by Mass Spectrometry (ZooMS) is widely used for collagen-based taxonomic analysis. It compares tryptic collagen peptide marker combinations with reference spectra using matrix-assisted laser desorption/ionisation time-of-flight mass spectrometry^15-19^. ZooMS is efficient but destructive, and analytical outcomes vary with tissue preservation, burial history and laboratory contamination. FTIR-ATR has therefore been explored as a rapid prescreening method. The amide-I/phosphate ratio (AmI/P) measures organic-region absorbance relative to phosphate and has been used to rank collagen-rich bone^19,20^. Whole-bone nitrogen and C:N ratios, amino-acid racemisation and macroscopic preservation provide complementary assessments of sample preservation^21-24^. The infrared splitting factor (IRSF) describes phosphate-band splitting and is commonly interpreted as an index of apatite crystallinity or crystal order^25-27^. The carbonate/phosphate ratio (C/P) expresses carbonate absorbance relative to phosphate and records carbonate loss, substitution or secondary input^28,29^. Kontopoulos et al. reported Am/P = 0.02 for collagen-yield screening and IRSF = 4.2 for endogenous-DNA screening, providing separate reference values for two molecular endpoints in archaeological bone^19^. Their applicability to dentine and humid subtropical karst material therefore requires evaluation.
+
+The Meiling-Zhaoyangshan locality in Liyang, Jiangsu Province, lies in the East Asian monsoon region, and the excavated locality is a limestone cave^30,31^. Its mammalian assemblage includes *Cervus* sp., *Crocuta* sp., *Ursus* sp., *Rhinoceros sinensis*, Bovidae, *Panthera tigris* and *Sus* sp., with bone, dentine and enamel records represented. A recent study at Hualongdong combined infrared screening with direct mass spectrometry across the same three tissues in a southern Chinese limestone-cave assemblage^32^. This study evaluates how existing FTIR-ATR prescreening criteria affect candidate selection in the Meiling-Zhaoyangshan assemblage. It asks whether AmI/P can rank candidates within tissue classes, whether applying IRSF 4.2 as a hard exclusion value would remove plausible candidates, and how the FTIR indices correspond to MALDI-TOF-MS marker recovery in the comparative materials. The comparison set includes a positive process reference, paired tissues from the project *Ursus* sp. specimen and specimens with marked mineral alteration. The highest-ranked local fossils provide candidates for direct validation.
+
+# Results
+
+## Analytical materials and records
+
+The analytical set comprised 63 specimens: 57 local fossils from the Meiling-Zhaoyangshan fauna and six comparative specimens. Each comparison material served a specific purpose. Modern *Ovis* sp. dentine served as a positive process reference. Project *Ursus* sp. bone and dentine records provided a within-project tissue comparison. Crocodylidae osteoderms from the Zuojiang basin were used to compare organic-region FTIR signals with MALDI marker patterns in altered material. *Psittacosaurus* sp. bone from Liaoxi represented an extreme example of mineral alteration. Published *U. spelaeus* bone peak-list positions anchored selected Ursidae collagen-marker windows.
+
+The local fauna was catalogued by taxon and tissue. The main local groups were *Cervus* sp. antler, bone and tooth, *Crocuta* sp. tooth and bone, *Ursus* sp. tooth and bone, *Rhinoceros sinensis* tooth and bone, Bovidae tooth and bone, *Panthera tigris* tooth, and *Sus* sp. tooth and bone. Where a tooth retained enamel and dentine, the two tissues were partitioned into separate analytical records because enamel and dentine differ in mineral content, porosity, collagen abundance and expected peptide yield. This yielded a larger FTIR record set than the specimen count alone. The PCA used 118 complete FTIR records with values for IRSF, C/P, AmI/P and three peak-width variables.
+
+## FTIR spectra show weak organic signal and variable mineral alteration
+
+The filtered FTIR-ATR overlay of 118 individually normalised analytical records (Fig. 12) showed the expected mineral bands of bioapatite, while organic-region absorbance was generally weak in the Meiling-Zhaoyangshan records. The phosphate ν3 band near 1035 cm⁻¹ and carbonate ν3 band near 1415 cm⁻¹ were usually discernible. Absorbance near the amide-I region at 1650 cm⁻¹ was generally low or partly obscured, indicating weak or masked organic-region signal in most local records. Ratio-based comparison controlled for variation in ATR-crystal contact, surface geometry and powder distribution by expressing amide-I absorbance relative to the mineral phosphate band.
+
+The amide-I interval can include collagen, non-collagen organics, structural water and humic substances, particularly in porous tissues exposed to groundwater and sediment organics^19,20,33^. The Crocodylidae osteoderms had AmI/P values of 0.026-0.033. MALDI records from the same source specimens allow these elevated values to be compared with marker-group recovery.
+
+The *Psittacosaurus* sp. comparative bones had carbonate ν3 peak positions of 1426.1 and 1425.1 cm⁻¹, about 10-13 cm⁻¹ above the remainder of the dataset, whose values were mostly 1409-1417 cm⁻¹. This displacement is compatible with secondary carbonate contribution or diagenetic mineral replacement^28,29,34,35^. The shift identifies these records as a mineral-alteration extreme and makes carbonate ν2 and ν4 bands the next targets for phase characterisation.
+
+## AmI/P supports candidate ranking within tissues
+
+The local fossils had low AmI/P values overall (Fig. 13). Their median AmI/P was 0.013, below the Am/P reference value of 0.02 reported for archaeological bone collagen screening^19^. Across the final 118-record dataset, median AmI/P was 0.015 in bone, 0.015 in dentine and 0.010 in enamel.
+
+Within the local assemblage, ZX-3505 (AmI/P = 0.023) and ZX-1153 (AmI/P = 0.021) lie near the upper ends of their respective tissue distributions. They are the first candidates for direct MALDI-TOF-MS or LC-MS/MS testing, paired with lower-ranked records from the same tissue classes.
+
+## IRSF and C/P provide mineral context for candidate selection
+
+IRSF showed a clearer tissue gradient (Fig. 13). Median IRSF was 4.37 in bone, 4.25 in dentine and 4.11 in enamel after the two out-of-set records were excluded. The local fossil range was 3.53-5.63, indicating variation in phosphate-band splitting and inferred apatite order. Higher IRSF generally corresponds to larger or more ordered apatite crystallites.
+
+For the project *Ursus* sp. specimen, the dentine and bone FTIR records lay on opposite sides of the IRSF value of 4.2, at 4.38 and 4.09, respectively. MALDI-TOF-MS analyses of separate preparations from the same tissues each matched the same 3/10 groups in the *U. arctos* reference entry. The dentine record was therefore retained for peptide testing.
+
+C/P also varied by tissue (Fig. 13). Bone had a median C/P of 0.158, dentine 0.154 and enamel 0.092. These values reflect a mixture of original tissue chemistry, carbonate substitution or loss, and secondary carbonate input. In this karst setting, C/P is read together with carbonate peak position and IRSF to describe the mineral context of each candidate.
+
+## PCA separates peak-shape variation from organic and carbonate ratios
+
+PCA was performed on the 118 records with complete values for IRSF, C/P, AmI/P, 50%FWHM, 80%FWHM and 85%FWHM (Figs. 14-16). The first three components explained 88.1% of the total variance. PC1 explained 51.9% and was dominated by the peak-width variables and IRSF, with a smaller contribution from AmI/P. PC2 explained 20.9% and was driven mainly by C/P and AmI/P. PC3 explained 15.3% and contrasted AmI/P with C/P.
+
+The PCA separated variation in peak width and apatite order from variation in C/P and AmI/P. This pattern agrees with evidence that the organic and inorganic fractions of archaeological bone can alter at different rates^33,36^ and supports interpreting the FTIR measurements together.
+
+## Three enamel records meet both literature reference values
+
+Three local enamel records met both AmI/P \> 0.02 and IRSF \< 4.2 in the pairwise indicator plots (Fig. 17): ZX1018_GUAN_Y (AmI/P = 0.027, IRSF = 3.55), ZX357_tiger_Y (0.021, 3.64) and ZX979_tiger_Y (0.025, 3.60). Local bone and dentine occupied other parts of the two-index space. These three enamel records form the initial enamel subset for direct validation.
+
+## Comparative MALDI records differ in their matched marker patterns
+
+Eight comparative analytical records were processed by MALDI-TOF-MS: two modern *Ovis* sp. dentine records from the positive process reference, one modern *Ovis* sp. enamel-associated preparation, project *Ursus* sp. dentine, bone and enamel records, and two Crocodylidae osteoderm records. Figure 18 shows a representative four-record panel, and Table 1 reports all eight records.
+
+Table 1 links the available source-tissue FTIR values with record-level MALDI peak counts, marker-group results and contaminant screening.
+
+The two modern *Ovis* sp. dentine MALDI records matched 8/12 and 7/12 groups in the *O. aries* reference entry. Both records map to the same catalogued source dentine and share its AmI/P value of 0.177 and IRSF value of 3.65. The enamel-associated preparation also matched 8/12 groups and was highly correlated with the two dentine spectra in the log1p feature-intensity matrix (Pearson r = 0.917 and 0.902). Together, the dentine records show that the extraction-to-MALDI workflow recovered the expected bovid collagen-marker pattern from the positive process reference.
+
+For all three modern *Ovis* sp. records, *Gazella* sp. occupied the first automated row while *O. aries* and several other 12-group bovid entries had the same marker-group count. Marker-based searches can return several taxa with the same group count when they share the recovered peptide combination^37,38^. In this known *Ovis* process reference, the shared bovid marker pattern is the relevant analytical result.
+
+## Project *Ursus* bone and dentine share three matched groups
+
+MALDI-TOF-MS analyses of the project *Ursus* sp. dentine and bone preparations each matched the same three of ten groups in the *U. arctos* reference entry: COL1α2 484-498, COL1α2 793-816 and COL1α1 586-618. The corresponding FTIR and MALDI preparations were sampled separately from the same source specimen and tissue. Their dentine and bone IRSF values were 4.38 and 4.09, respectively.
+
+The project *Ursus* sp. enamel record produced a different pattern: 3/8 groups in the first-ranked *Eumetopias jubatus* entry and six screened contaminant masses. The first-ranked entry and contaminant burden distinguish this result from the paired dentine and bone records.
+
+Published Ursidae ZooMS work provides the external positions used in Fig. 19. García-Vázquez et al. analysed 30 ursid specimens using MALDI-TOF-MS and reported recurrent markers including P1, B, D and G, together with variability in several Ursidae markers^39^. Their official supplementary material contains full peak lists. The project *Ursus* sp. dentine and bone spectra overlap the B, D and F windows of the published *U. spelaeus* E-3-89 bone-collagen peak list within the predefined ±1.3 m/z tolerance. The three positional agreements support the presence of signals in collagen-related regions, while the project specimen remains catalogued as *Ursus* sp.
+
+## Selected m/z windows show comparative marker patterns
+
+The selected-window plots (Fig. 20) focus on collagen-marker m/z regions across the positive process reference, project *Ursus* sp. tissues and a Crocodylidae osteoderm. The *Ovis* sp. dentine record contains the broadest set of labelled marker peaks, while the paired project *Ursus* sp. dentine and bone records share peaks near 1453.9, 2163.4 and 2853.7-2853.8 m/z.
+
+Both Crocodylidae osteoderm records returned zero marker-group matches across all eight included reptile reference entries. `CROC_PLATE_01` contained 165 detected peaks and six screened contaminant masses, while `CROC_PLATE_02` contained 245 detected peaks and five screened contaminant masses.
+
+Contaminant-mass screening detected keratin, trypsin-related peaks, CHCA/4HCCA clusters and bovine casein masses. The largest burdens occurred in the project *Ursus* sp. enamel and Crocodylidae records. Automated candidate rows were interpreted from the marker combination, contaminant count and agreement with the recorded specimen identity^37^.
+
+# Discussion
+
+## AmI/P ranks candidates within tissues
+
+FTIR-ATR provides a fast way to order candidates before destructive peptide analysis. AmI/P captures organic-region absorbance relative to phosphate, and tissue stratification reduces the influence of large compositional differences among bone, dentine and enamel. Structural water, humic substances and degraded non-collagen material also contribute near the amide-I region^19,20^. The AmI/P ranking is therefore interpreted alongside IRSF, C/P and carbonate peak position.
+
+Hualongdong provides the closest published regional comparison. Direct mass spectrometry there produced heterogeneous outcomes across bone, dentine and enamel^32^. At Meiling-Zhaoyangshan, AmI/P ranked records within each tissue, while IRSF, C/P and carbonate peak position characterised mineral alteration. ZX-3505 and ZX-1153 are the first local targets for a peptide validation round.
+
+## Mineral indices refine candidate selection
+
+IRSF, C/P and carbonate peak position describe different aspects of mineral alteration. The organic and inorganic fractions of archaeological bone can change at different rates^33,36^. In the PCA, the peak-width variables and IRSF contributed mainly to PC1, whereas C/P and AmI/P contributed more strongly to PC2. The project *Ursus* sp. records show how this distinction affects candidate selection: dentine and bone had IRSF values of 4.38 and 4.09, yet preparations from both tissues matched the same three of ten *U. arctos* reference-entry groups. The dentine record should remain in the direct-testing set.
+
+The locality is a limestone cave in the East Asian monsoon region^30,31^. Water movement, dissolution, ion exchange, secondary mineral precipitation and microbial activity are plausible diagenetic processes in such a setting^7,33,40^, while protein degradation increases with temperature^5,9^. These processes could contribute to the broad IRSF range and shifted carbonate peaks observed in the comparative material.
+
+Bone-mineral recrystallisation can lower mineral solubility^41^, and spatial confinement within a collagen fibre lattice can increase collagen thermal stability^42^. Matched mineral, histological and peptide measurements can test how these processes contribute to the tissue-specific patterns in future work.
+
+## MALDI results differ among the comparison materials
+
+The modern *Ovis* sp. dentine records show that the preparation and MALDI workflow recovered a broad bovid collagen-marker pattern. Project *Ursus* sp. dentine and bone shared a marker-group pattern, although their IRSF values differed. The Crocodylidae osteoderms add a contrasting pattern: elevated AmI/P, zero marker-group matches in the available reptile reference table and multiple screened contaminant masses. Published *U. spelaeus* bone-collagen positions anchor the B, D and F windows. The three local enamel records that met both reference values define a separate enamel group for direct testing.
+
+Figure 19 compares the project *Ursus* sp. dentine and bone spectra with the B, D and F marker positions in the published *U. spelaeus* E-3-89 bone-collagen peak list^39^. The three positional agreements identify targets for sequence-level confirmation of the catalogued *Ursus* sp. specimen.
+
+## Mineral alteration and tissue structure shape interpretation
+
+Dentine should be considered separately from porous bone and osteoderm. It contains collagen within a dense mineralised matrix, although dentinal tubules permit fluid access. Porous bone and osteoderm have larger internal surface areas exposed to groundwater, microbial attack and secondary mineral precipitation. Diagenetic access therefore depends on pore structure and surface area as well as tissue chemistry^7,33^.
+
+C/P also requires contextual interpretation. Carbonate in bioapatite can be endogenous, substituted, lost, adsorbed onto crystal surfaces or introduced through secondary precipitation. The *Psittacosaurus* sp. bones illustrate this range: their carbonate ν3 peaks at 1426.1 and 1425.1 cm⁻¹ are shifted relative to the rest of the dataset, making carbonate ν2 and ν4 measurements useful for phase assignment^28,29,34,35^. Similar C/P medians in bone and dentine, despite their structural differences, show why C/P should be interpreted with carbonate position and tissue identity^36^.
+
+Candidate selection can therefore proceed in two steps: rank records by AmI/P within each tissue, then assess IRSF, C/P and carbonate peak position before peptide analysis.
+
+## Study limitations and validation priorities
+
+No local Meiling-Zhaoyangshan fossil has been analysed by MALDI-TOF-MS, so direct peptide evidence is still needed to test the FTIR ranking. The IRSF comparison currently rests on one project *Ursus* sp. specimen whose provenance and age require confirmation. The comparison materials differ in taxon, age, locality, tissue structure and burial history. Collection repositories, accession series and sampling-permission identifiers also remain incomplete.
+
+Several analytical controls and metadata fields remain unresolved. The available files contain no procedural, extraction or digestion blank and do not specify the calibration standard, matrix formulation or allocation of the reported 500 laser shots. The reptile table lacks a Crocodylidae entry and contains duplicated marker-column names, so its zero-group rows remain unassigned. Metadata do not resolve the *Ovis* replicate type or enamel-preparation purity. Published Ursidae comparisons currently comprise *U. spelaeus* and *U. arctos* bone-collagen MALDI peak lists^39^ and a 2026 enamel LC-MS/MS dataset^43^; no traceable open dentine MALDI-TOF-MS peak list or raw dataset was located.
+
+A prospective validation round should include high, intermediate and low-ranked records within each sampled tissue, together with procedural, extraction, digestion and instrument blanks, replicate spots and matched bone-dentine material where available. Fixed panel definitions and acquisition settings will allow screening performance to be estimated across the full ranking. ZX-3505 and ZX-1153 remain the priority local candidates and should be tested alongside stratified lower-ranked records.
+
+# Conclusion
+
+FTIR-ATR provides a practical basis for candidate selection at Meiling-Zhaoyangshan. AmI/P ranks records within tissues, while IRSF, C/P and carbonate peak position characterise mineral alteration. The project *Ursus* sp. dentine combined an IRSF of 4.38 with a 3/10 match in the *U. arctos* reference entry, supporting its retention for direct testing. The modern *Ovis* sp. process reference yielded 8/12 and 7/12 matches. These results support AmI/P ranking within tissues followed by evaluation of the mineral indices.
+
+Direct validation should now begin with ZX-3505, ZX-1153 and lower-ranked records from the same tissues, analysed with matched blanks, replicate spots and fixed marker panels.
+
+# Methods
+
+## Materials and tissue recording
+
+The local material came from the Meiling-Zhaoyangshan late Pleistocene cave locality at Xiaomeiling, Liyang, Jiangsu Province, near 31°11′21.47″ N, 119°24′35.92″ E, at an elevation of approximately 180 m^31^. The sample comprised 57 mammalian fossil specimens assigned or provisionally assigned to *Cervus* sp., *Crocuta* sp., *Ursus* sp., *Rhinoceros sinensis*, Bovidae, *Panthera tigris* and *Sus* sp. Available source records place them in three excavation units: Meiling slope 1, Meiling 1# and Cave 2B. The principal tissues were bone, dentine and enamel.
+
+Six comparative specimens were added: two Neolithic Crocodylidae osteoderms from the Zuojiang basin (GLP-4 and CKPT1), two Early Cretaceous *Psittacosaurus* sp. bones recorded as originating from Liaoxi, one project *Ursus* sp. mandible with tooth material, and one modern *Ovis* sp. tooth recorded as purchased at Nanjing Xianlin market. The *Ovis* dentine served as a positive process reference, the project *Ursus* records as a within-project tissue comparison, and the Crocodylidae records as mineral-alteration and analytical contrasts.
+
+Each specimen was documented photographically before analysis. Where a specimen contained more than one tissue type, tissues were recorded separately. Dentine and enamel from the same tooth were retained as separate analytical records to preserve their distinct protein and mineral characteristics. The resulting FTIR record table therefore contains tissue-level analytical records in addition to specimen-level information.
+
+## FTIR-ATR acquisition and index calculation
+
+FTIR-ATR spectra were acquired with a Thermo Nicolet iS10 FTIR spectrometer equipped with a diamond ATR accessory. The spectral range was 4000 to 400 cm⁻¹, the resolution was 4 cm⁻¹, and each spectrum accumulated 32 scans. Before each measurement, the ATR crystal was cleaned with ethanol and allowed to dry. An air background spectrum was collected after evaporation. Flat surfaces or broken cross-sections were measured when contact was reproducible. Powder aliquots were used where specimen geometry precluded stable contact.
+
+Spectra were processed in OMNIC using the same background-subtraction and baseline-correction procedure. The three ratios were calculated from exported peak heights. AmI/P was A1650/A1035 and followed the amide/phosphate screening concept with project-specific peak definitions^19,20^. C/P was A1415/A1035, adapted from the archaeological-bone C/P method^19,34^. IRSF was (A565 + A605)/A595 within 495-750 cm⁻¹, following established phosphate-splitting conventions^19,25,26^.
+
+Kontopoulos et al. calibrated Am/P = 0.02 against collagen yield using 1640/1010 cm⁻¹ and IRSF = 4.2 against endogenous DNA using (600 + 560)/590 cm⁻¹^19^. This dataset used 1650/1035 cm⁻¹ for AmI/P and (565 + 605)/595 cm⁻¹ for IRSF. Candidate selection used the tissue-specific distributions together with IRSF, C/P and carbonate peak position.
+
+## Collagen extraction and MALDI-TOF-MS
+
+For each mass spectrometry preparation, 10-20 mg of skeletal material, as powder or a small fragment, was processed using a study-specific adaptation of collagen peptide mass-fingerprinting protocols^15^. Samples were vortexed for 30 s in 500 µl ultrapure water and centrifuged at 3,000 rpm for 2 min. The water wash was repeated once, followed by one wash with 500 µl of 75% ethanol. Each pellet received 500 µl 0.6 M HCl and was held at 4 °C. If demineralisation was incomplete, the sample was centrifuged at 5,000 rpm for 5 min, the supernatant retained at 4 °C and the pellet exposed to fresh acid until softened. Acid-soluble fractions were transferred in batches to 30 kDa ultrafilters and centrifuged at 3,700 rpm for 20 min. Buffer exchange used repeated 500 µl additions of 50 mM ammonium bicarbonate. To recover protein, 100 µl buffer was added and left for 2 min before the filter was inverted into a clean tube and centrifuged at 3,500 rpm for 2 min. A 100 µl aliquot received 1 µl trypsin (0.4 µg µl⁻¹), was incubated for 18 h at 37 °C and 500 rpm, and was acidified with 1 µl 5% trifluoroacetic acid.
+
+Digests were desalted with C18 ZipTips according to the project record. Tips were conditioned twice with methanol and twice with 80% acetonitrile in 0.1% trifluoroacetic acid, equilibrated twice with 0.1% trifluoroacetic acid, loaded by six aspiration-dispense cycles from the 100 µl digest, washed twice and eluted by five aspiration cycles into 40% acetonitrile in 0.1% trifluoroacetic acid. TN226 describes the general use of ZipTip C18/C4 for fractionation^44^; the recorded project solvents and aspiration cycles are specified here. Eluates were concentrated to approximately 5 µl in a vacuum centrifuge at 60 °C and 500 rpm for 15-20 min and stored at −20 °C.
+
+MALDI-TOF-MS was performed on a third-party analytical platform. Raw mzXML records identify a Bruker Daltonics ultraFlex TOF/TOF instrument, MALDI ionisation, TOF analysis, flexControl 3.4.169.5 acquisition and positive-polarity spectra. Parent-file names record CHCA matrix and reflector-positive (RP) mode. Relative laser settings were 100 for *Ursus* and Crocodylidae preparations and 70 for *Ovis* preparations. Recorded scan bounds were approximately m/z 500-4,000 for the *Ursus* and Crocodylidae files and m/z 500-5,000 for the *Ovis* files. Project notes describe 1 µl sample spots overlaid with 1 µl matrix solution.
+
+Peak lists were assessed with a project-specific reference-entry matching workflow informed by the semi-automated approach described for SpecieScan^37^. The implementation loaded local mammal and reptile CSV reference tables and treated each non-empty marker column in a species entry as one group. For each entry, the highest-intensity peak within ±1.3 m/z after median offset estimation counted as one group match; offset estimation required at least three supporting peaks within a ±2.0 m/z search interval. Candidate rows were ranked by matched group count, matched fraction and auxiliary correlation. The number of non-empty groups varied among entries, so Table 1 reports each named denominator. Consistent with the SpecieScan interpretation of closest candidates, marker number and combination, known specimen identity and contaminant burden were read together, with manual review for records containing four or fewer marker groups^37^. Keratin, trypsin-related, matrix-related and bovine casein masses were screened at ±0.3 Da.
+
+## Data analysis
+
+FTIR indices and peak-shape variables were exported as CSV tables. The two records outside the final 63-specimen design were excluded before statistical analysis. This left 118 complete records: 36 bone, 39 dentine and 43 enamel. PCA was performed on IRSF, C/P, AmI/P, 50%FWHM, 80%FWHM and 85%FWHM using the R function `prcomp` with `scale. = TRUE`. Pairwise indicator plots and tissue-level summaries were generated from the same filtered table.
+
+For comparison among records, raw spectra were trimmed to m/z 500-3,500, square-root transformed, smoothed by Savitzky-Golay filtering (half-window 10), baseline-corrected with SNIP (100 iterations) and normalised to total ion current. Spectra were aligned by lowess warping with a half-window of 20, a signal-to-noise ratio of 3 and a tolerance of 0.002; peaks were detected at a signal-to-noise ratio of 3 and binned with a tolerance of 0.002. Pearson correlations were calculated from the log1p-transformed feature-intensity matrix. The two *Ovis* dentine MALDI records map to one catalogued source dentine and one source-tissue FTIR measurement. The project *Ursus* sp. dentine FTIR and MALDI preparations came from the same source specimen and tissue and were sampled separately. `CROC_PLATE_01` maps to CKPT1 (坡灰) and `CROC_PLATE_02` to GLP-4 (坡叫环) at source-specimen level. Full-spectrum views were retained for visual assessment, and selected diagnostic windows were used for marker comparison.
+
+# Tables
+
+| **MALDI record** | **Material and tissue** | **Source-tissue FTIR, AmI/P; IRSF** | **Detected peaks, S/N ≥ 3** | **Matched groups, comparison entry** | **Automated candidate** | **Screened contaminant masses** |
+|---|---|---:|---:|---|---|---:|
+| `SHEEP_DENTINE_01` | Modern *Ovis* sp. dentine | 0.177; 3.65 | 306 | 8/12, *O. aries* | *Gazella* sp. | 0 |
+| `SHEEP_DENTINE_02` | Modern *Ovis* sp. dentine | 0.177; 3.65 | 422 | 7/12, *O. aries* | *Gazella* sp. | 1 |
+| `SHEEP_ENAMEL_01` | Modern *Ovis* sp. enamel-associated preparation | 0.029-0.033; 3.65-3.67 | 201 | 8/12, *O. aries* | *Gazella* sp. | 0 |
+| `BEAR_DENTINE_01` | Project *Ursus* sp. dentine | 0.047; 4.38 | 365 | 3/10, *U. arctos* | *U. arctos* | 0 |
+| `BEAR_BONE_01` | Project *Ursus* sp. bone | 0.030; 4.09 | 271 | 3/10, *U. arctos* | *U. arctos* | 1 |
+| `BEAR_ENAMEL_01` | Project *Ursus* sp. enamel | NA | 237 | 3/8, *E. jubatus* | *E. jubatus* | 6 |
+| `CROC_PLATE_01` | CKPT1 Crocodylidae osteoderm | 0.027-0.033; 3.97-4.33 | 165 | 0 across 8 reptile entries | Unassigned | 6 |
+| `CROC_PLATE_02` | GLP-4 Crocodylidae osteoderm | 0.026-0.029; 4.04-4.32 | 245 | 0 across 8 reptile entries | Unassigned | 5 |
+
+  : Table 1. Source-linked FTIR context and record-level MALDI-TOF-MS results for the eight comparative records. FTIR ranges summarise multiple measurements of the linked source tissue. Peak counts come from the shared m/z 500-3,500 preprocessing and S/N ≥ 3 quality-control table. Marker-group fractions use the denominator of the named comparison entry; the Crocodylidae rows report zero matches across all eight included reptile entries. Contaminant masses were screened at ±0.3 Da. Automated candidate reports the first supported row, with zero-group rows listed as unassigned.
+
+# Data availability
+
+Processed FTIR indices, MALDI-TOF-MS peak tables and source data underlying the figures are available for peer review. Raw instrument files and specimen metadata will be deposited subject to collection permissions. Repository and accession: \[pending repository selection and deposition\].
+
+# Code availability
+
+Analysis and figure-generation scripts will accompany the deposited data. Repository and accession: \[pending repository selection and deposition\].
+
+# Author contributions
+
+[AUTHOR]: data curation, formal analysis, investigation, visualisation and writing: original draft. Additional authors and CRediT roles: \[pending confirmation of the final author list\].
+
+# Acknowledgements
+
+Sampling permissions, institutional support and analytical-platform access: \[details to be supplied by the authors\].
+
+# Funding
+
+Funding: \[funder names and grant numbers to be supplied by the authors\].
+
+# Competing interests
+
+The author declares no competing interests.
+
+# References
+
+1\. Lieberman, D. E. Homology and hominid phylogeny: problems and potential solutions. *Evol. Anthropol.* **7**, 142-151 (1999).
+
+2\. Pääbo, S. Molecular cloning of ancient Egyptian mummy DNA. *Nature* **314**, 644-645 (1985).
+
+3\. Willerslev, E. & Cooper, A. Ancient DNA. *Proc. R. Soc. B* **272**, 3-16 (2005).
+
+4\. Allentoft, M. E. et al. The half-life of DNA in bone: measuring decay kinetics in 158 dated fossils. *Proc. R. Soc. B* **279**, 4724-4733 (2012).
+
+5\. Collins, M. J., Riley, M. S., Child, A. M. & Turner-Walker, G. A basic mathematical simulation of the chemical degradation of ancient collagen. *J. Archaeol. Sci.* **22**, 175-183 (1995).
+
+6\. Collins, M. J. et al. The survival of organic matter in bone: a review. *Archaeometry* **44**, 383-394 (2002).
+
+7\. Trueman, C. N. & Martill, D. M. The long-term survival of bone: the role of bioerosion. *Archaeometry* **44**, 371-382 (2002).
+
+8\. Rich, A. & Crick, F. H. C. The structure of collagen. *Nature* **176**, 915-916 (1955).
+
+9\. Wadsworth, C. & Buckley, M. Proteome degradation in fossils: investigating the longevity of protein survival in ancient bone. *Rapid Commun. Mass Spectrom.* **28**, 605-615 (2014).
+
+10\. Demarchi, B. et al. Protein sequences bound to mineral surfaces persist into deep time. *eLife* **5**, e17092 (2016).
+
+11\. Cappellini, E. et al. Early Pleistocene enamel proteome from Dmanisi resolves *Stephanorhinus* phylogeny. *Nature* **574**, 103-107 (2019).
+
+12\. Welker, F. et al. Enamel proteome shows that *Gigantopithecus* was an early diverging pongine. *Nature* **576**, 262-265 (2019).
+
+13\. Welker, F. et al. The dental proteome of *Homo antecessor*. *Nature* **580**, 235-238 (2020).
+
+14\. Fu, Q. et al. Enamel proteins from six *Homo erectus* specimens across China. *Nature* **655**, 141-147 (2026).
+
+15\. Buckley, M., Collins, M., Thomas-Oates, J. & Wilson, J. C. Species identification by analysis of bone collagen using matrix-assisted laser desorption/ionisation time-of-flight mass spectrometry. *Rapid Commun. Mass Spectrom.* **23**, 3843-3854 (2009).
+
+16\. Richter, K. K., Codlin, M. C., Seabrook, M. & Warinner, C. A primer for ZooMS applications in archaeology. *Proc. Natl Acad. Sci. USA* **119**, e2109323119 (2022).
+
+17\. Welker, F., Soressi, M., Rendu, W., Hublin, J.-J. & Collins, M. Using ZooMS to identify fragmentary bone from the Late Middle/Early Upper Palaeolithic sequence of Les Cottés, France. *J. Archaeol. Sci.* **54**, 279-286 (2015).
+
+18\. Brown, S. et al. Identification of a new hominin bone from Denisova Cave, Siberia using collagen fingerprinting and mitochondrial DNA analysis. *Sci. Rep.* **6**, 23559 (2016).
+
+19\. Kontopoulos, I. et al. Screening archaeological bone for palaeogenetic and palaeoproteomic studies. *PLoS ONE* **15**, e0235146 (2020).
+
+20\. Lebon, M., Reiche, I., Gallet, X., Bellot-Gurlet, L. & Zazzo, A. Rapid quantification of bone collagen content by ATR-FTIR spectroscopy. *Radiocarbon* **58**, 131-145 (2016).
+
+21\. Brock, F., Higham, T. & Bronk Ramsey, C. Pre-screening techniques for identification of samples suitable for radiocarbon dating of poorly preserved bones. *J. Archaeol. Sci.* **37**, 855-865 (2010).
+
+22\. Poinar, H. N., Höss, M., Bada, J. L. & Pääbo, S. Amino acid racemization and the preservation of ancient DNA. *Science* **272**, 864-866 (1996).
+
+23\. DeNiro, M. J. Postmortem preservation and alteration of in vivo bone collagen isotope ratios in relation to palaeodietary reconstruction. *Nature* **317**, 806-809 (1985).
+
+24\. Wehmiller, J. F. Amino acid studies of the Del Mar, California, midden site: apparent rate constants, ground temperature models, and chronological implications. *Earth Planet. Sci. Lett.* **37**, 184-196 (1977).
+
+25\. Weiner, S. & Bar-Yosef, O. States of preservation of bones from prehistoric sites in the Near East: a survey. *J. Archaeol. Sci.* **17**, 187-196 (1990).
+
+26\. Shemesh, A. Crystallinity and diagenesis of sedimentary apatites. *Geochim. Cosmochim. Acta* **54**, 2433-2438 (1990).
+
+27\. France, C. A. M., Sugiyama, N. & Aguayo, E. Establishing a preservation index for bone, dentin, and enamel bioapatite mineral using ATR-FTIR. *J. Archaeol. Sci. Rep.* **33**, 102551 (2020).
+
+28\. Scaggion, C. et al. A fresh perspective on infrared spectroscopy as a prescreening method for molecular and stable isotopes analyses on ancient human bones. *Sci. Rep.* **14**, 1028 (2024).
+
+29\. Hedges, R. E. M. Bone diagenesis: an overview of processes. *Archaeometry* **44**, 319-328 (2002).
+
+30\. Lu, F. et al. Variability of East Asian summer monsoon precipitation during the Holocene and possible forcing mechanisms. *Clim. Dyn.* **52**, 969-989 (2019).
+
+31\. Shi, J., Zhang, J. & Yang, A. H. Survey and discovery of the Zhaoyangshan Palaeolithic locality at Xiaomeiling, Liyang, Jiangsu. *Dazhong Kaogu*, no. 7, 60-64 (2025) (in Chinese).
+
+32\. Tang, S. et al. A preliminary study of protein preservation in animal fossils from the Hualongdong site in Dongzhi County, Anhui. *Acta Anthropol. Sin.* **44**, 917-926 (2025). https://doi.org/10.16359/j.1000-3193/AAS.2025.0069
+
+33\. Kendall, C., Eriksen, A. M. H., Kontopoulos, I., Collins, M. J. & Turner-Walker, G. Diagenesis of archaeological bone and tooth. *Palaeogeogr. Palaeoclimatol. Palaeoecol.* **491**, 21-37 (2018).
+
+34\. Wright, L. E. & Schwarcz, H. P. Infrared and isotopic evidence for diagenesis of bone apatite at Dos Pilas, Guatemala: palaeodietary implications. *J. Archaeol. Sci.* **23**, 933-944 (1996).
+
+35\. Al-Akhras, M.-A. H. et al. Ancient and modern bone diagnosis: towards a better understanding of chemical and structural feature alterations. *Spectrochim. Acta A Mol. Biomol. Spectrosc.* **326**, 125259 (2025).
+
+36\. Beasley, M. M., Schoeninger, M. J., Miller, R. & Bartelink, E. J. Preservation of bone organic fraction is not predictive of the preservation of bone inorganic fraction when assessing stable isotope analysis sample quality control measures. *J. Archaeol. Sci.* **162**, 105886 (2024).
+
+37\. Végh, E. I. & Douka, K. SpecieScan: semi-automated taxonomic identification of bone collagen peptides from MALDI-ToF-MS. *Bioinformatics* **40**, btae054 (2024).
+
+38\. Oldfield, E. M., Dunstan, M. S., Chowdhury, M. P., Slimak, L. & Buckley, M. AutoZooMS: integrating robotics into high-throughput ZooMS for the species identification of palaeontological remains at Grotte Mandrin, France. *Archaeol. Anthropol. Sci.* **17**, 12 (2025).
+
+39\. García-Vázquez, A., Pinto-Llona, A. C., Maroto, J., Torres, T. & Grandal-d'Anglade, A. Characterising the cave bear *Ursus spelaeus* Rosenmüller by ZooMS: a review of peptide mass fingerprinting markers. *Earth Environ. Sci. Trans. R. Soc. Edinb.* **114**, 83-93 (2023).
+
+40\. Keenan, S. W. From bone to fossil: a review of the diagenesis of bioapatite. *Am. Mineral.* **101**, 1943-1951 (2016).
+
+41\. Berna, F., Matthews, A. & Weiner, S. Solubilities of bone mineral from archaeological sites: the recrystallization window. *J. Archaeol. Sci.* **31**, 867-882 (2004).
+
+42\. Miles, C. A. & Ghelashvili, M. Polymer-in-a-box mechanism for the thermal stabilization of collagen molecules in fibers. *Biophys. J.* **76**, 3243-3252 (1999).
+
+43\. Gutiérrez-Carbajal, A., Santos, E., Lizano, E. et al. Palaeoproteomic insights into the evolutionary history of cave bears from southwestern Europe. *Sci. Rep.* (2026). https://doi.org/10.1038/s41598-026-58093-x
+
+44\. Millipore Corporation. Fractionation of complex peptide or protein mixtures prior to MALDI-TOF MS using ZipTip C18, ZipTip µ-C18 and ZipTip C4 pipette tips. *Technical Note TN226* (Millipore Corporation, 30 March 2000). <https://www.merckmillipore.com/deepweb/assets/sigmaaldrich/product/documents/281/670/tn226.pdf>
+
+# Figures
+
+![Fig. 1. Location of the Meiling-Zhaoyangshan late Pleistocene cave locality in Liyang, Jiangsu Province.](assets/media/figure1_map_en.png){width="6.2in"}
+
+![Fig. 2. Workflow for FTIR-ATR screening and prospective peptide validation. Samples are ranked by AmI/P within tissues, then assessed using IRSF, C/P and carbonate peak position. The diagram also shows the planned blanks, stratified candidate selection and matched mineral, histological and peptide measurements.](assets/media/figure2_workflow_en.svg){width="6.55in"}
+
+![Fig. 3. Taxonomic composition of the analysed specimens.](assets/media/image3.png){width="6.2in" height="4.3447692475940505in"}
+
+![Fig. 4. *Cervus* sp. antler and bone specimens from the Meiling-Zhaoyangshan assemblage.](assets/media/image4.png){width="5.35in" height="7.558076334208224in"}
+
+![Fig. 5. *Cervus* sp. dental specimens from the Meiling-Zhaoyangshan assemblage.](assets/media/image5.png){width="5.35in" height="7.558076334208224in"}
+
+![Fig. 6. *Crocuta* sp. dental and bone specimens from the Meiling-Zhaoyangshan assemblage.](assets/media/image6.png){width="5.35in" height="7.558076334208224in"}
+
+![Fig. 7. *Ursus* sp. and *Sus* sp. specimens from the Meiling-Zhaoyangshan assemblage.](assets/media/image7.png){width="5.35in" height="7.558076334208224in"}
+
+![Fig. 8. *Rhinoceros sinensis* dental and bone specimens from the Meiling-Zhaoyangshan assemblage.](assets/media/image8.png){width="5.35in" height="7.558076334208224in"}
+
+![Fig. 9. *Panthera tigris* and Bovidae specimens from the Meiling-Zhaoyangshan assemblage.](assets/media/image9.png){width="5.35in" height="7.558076334208224in"}
+
+![Fig. 10. Comparative materials including Crocodylidae osteoderms, *Psittacosaurus* sp. bone and a modern *Ovis* sp. tooth.](assets/media/image10.png){width="6.2in" height="4.379445538057743in"}
+
+![Fig. 11. Project *Ursus* sp. mandible and tooth material.](assets/media/image11.png){width="6.2in" height="4.379445538057743in"}
+
+![Fig. 12. Filtered ATR-FTIR overlay of 118 analytical records between 400 and 1,800 cm⁻¹. Each trace was normalised independently to 0-1 for spectral-shape comparison. Colours distinguish 104 Meiling-Zhaoyangshan records, 11 other comparative records and three *Ovis* sp. reference records. The count includes separately recorded tissue sections and replicates.](assets/media/image12.png){width="6.2in" height="3.80877624671916in"}
+
+![Fig. 13. Tissue-level distributions of (a) AmI/P, (b) IRSF and (c) C/P in the filtered 118-record dataset (bone, n = 36; dentine, n = 39; enamel, n = 43). Points show individual records; boxes show interquartile ranges and medians; whiskers span the 5th to 95th percentiles.](assets/media/image13.png){width="6.55in" height="2.324194006999125in"}
+
+![Fig. 14. PC1-PC2 score and loading plot from the six-variable FTIR PCA.](assets/media/image14.png){width="6.2in" height="5.287672790901137in"}
+
+![Fig. 15. PCA score distributions in the PC1-PC3 and PC2-PC3 planes.](assets/media/image15.png){width="6.2in" height="3.7676924759405073in"}
+
+![Fig. 16. PC1-PC2 score distributions stratified by tissue.](assets/media/image16.png){width="5.55in" height="7.279039807524059in"}
+
+![Fig. 17. Pairwise FTIR distributions for the filtered 118-record dataset: (a) AmI/P versus IRSF, (b) AmI/P versus C/P and (c) IRSF versus C/P. Dashed lines mark AmI/P = 0.02 in panels a and b and IRSF = 4.2 in panels a and c. Open rings in panel a identify the three local enamel records in the two-reference overlap: ZX1018_GUAN_Y, ZX357_tiger_Y and ZX979_tiger_Y. Colours distinguish provenance and symbols distinguish tissue.](assets/media/image17.png){width="6.2in" height="2.6707688101487315in"}
+
+![Fig. 18. Representative full-range MALDI-TOF-MS spectra: (A) modern *Ovis* sp. dentine, (B) project *Ursus* sp. dentine, (C) project *Ursus* sp. bone and (D) CKPT1 Crocodylidae osteoderm. Pink markers denote peaks assigned to matched reference-marker groups, blue markers denote matrix-related peaks, green markers denote screened contaminant masses and split markers denote overlap. AmI/P values and matched-group counts are shown at right. Each panel uses its own intensity scale.](assets/media/image18.png){width="6.2in" height="3.771in"}
+
+![Fig. 19. MALDI-TOF-MS peak-position overlap in the project *Ursus* sp. specimen. (a) Dentine is plotted upward and bone downward after independent base-peak normalisation and the pseudo-log transform I′ = log10(1 + 999I)/log10(1000) over m/z 800-3,500. (b) Dentine and bone traces in the B, D and F windows; grey dashed lines mark the published *U. spelaeus* E-3-89 bone-collagen peak-list positions^39^ and coloured points mark the observed project peaks within ±1.3 m/z.](assets/media/image19.png){width="6.535433070866142in" height="3.937007874015748in"}
+
+![Fig. 20. Selected m/z windows in modern *Ovis* sp. dentine, project *Ursus* sp. bone, dentine and enamel, and CKPT1 Crocodylidae osteoderm spectra. The left column spans m/z 1,400-1,700 and the right column spans m/z 2,800-3,100. Shaded bands mark reference-marker regions; pink points, dashed guides and labels mark observed peaks retained by the reference-entry comparison.](assets/media/image20.png){width="6.55in" height="4.828in"}
